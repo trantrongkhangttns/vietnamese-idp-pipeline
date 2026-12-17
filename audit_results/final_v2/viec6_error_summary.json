@@ -1,0 +1,374 @@
+{
+  "a_p1_prime|test|TOTAL_COST": {
+    "config": "a_p1_prime",
+    "split": "test",
+    "field": "TOTAL_COST",
+    "n_eval": 159,
+    "n_err": 43,
+    "g1_yolo_miss": 16,
+    "g2_ocr_wrong": 19,
+    "g3_extract_norm": 8,
+    "top_group": "2_OCR_wrong",
+    "top3_examples": [
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013bomoz.jpg",
+        "gt": "149.585.00 Tong so tien thanh toan:",
+        "pred": "Không tìm thấy",
+        "ocr_matched": "Tong so tien thanh toan:"
+      },
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013cleap.jpg",
+        "gt": "222.000 TỔNG TIỀN PHẢI T.TOÁN",
+        "pred": "22.000",
+        "ocr_matched": "22.000 | TỜNG TIẾN PHẢI T. TOÁN"
+      },
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013cllbf.jpg",
+        "gt": "253.000 253.000 Tổng tiền:",
+        "pred": "253.000",
+        "ocr_matched": "253.000"
+      }
+    ]
+  },
+  "a_p1_prime|test|TIMESTAMP": {
+    "config": "a_p1_prime",
+    "split": "test",
+    "field": "TIMESTAMP",
+    "n_eval": 161,
+    "n_err": 37,
+    "g1_yolo_miss": 20,
+    "g2_ocr_wrong": 15,
+    "g3_extract_norm": 2,
+    "top_group": "1_YOLO_miss",
+    "top3_examples": [
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013aagqw.jpg",
+        "gt": "Ngày Giờ 01/08/2020 20:13",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      },
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013cllbf.jpg",
+        "gt": "Thời gian: 09:03 13/07/2020",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      },
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013unjxn.jpg",
+        "gt": "Ngày: 10/05/2020 (09:12",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      }
+    ]
+  },
+  "a_p1_prime|test|ADDRESS": {
+    "config": "a_p1_prime",
+    "split": "test",
+    "field": "ADDRESS",
+    "n_eval": 163,
+    "n_err": 33,
+    "g1_yolo_miss": 8,
+    "g2_ocr_wrong": 22,
+    "g3_extract_norm": 3,
+    "top_group": "2_OCR_wrong",
+    "top3_examples": [
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013dxngu.jpg",
+        "gt": "VM+ HNI CC Nàng Hương Số 583 Km9 đường Nguyễn Trãi P. Văn Quán, Q. Hà Đông, TP HN",
+        "pred": "Số 583 Km9 đường Nguyễn Trái P Văn Quán, Q, Hà Đồng, TP HN",
+        "ocr_matched": "Số 583 Km9 đường Nguyễn Trái | P Văn Quán, Q, Hà Đồng, TP HN"
+      },
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013jiksh.jpg",
+        "gt": "TP.Cẩm Phả, T.Quảng Ninh Tổ 8, Khu 3B, P. Cẩm Trung",
+        "pred": "019",
+        "ocr_matched": "019"
+      },
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013sqona.jpg",
+        "gt": "248 Có Bi - Gio Lâm - Hà Nội",
+        "pred": "248 Phúc Anh Năm Hà Nội",
+        "ocr_matched": "248 Phúc Anh Năm Hà Nội"
+      }
+    ]
+  },
+  "d_p3_full|test|TOTAL_COST": {
+    "config": "d_p3_full",
+    "split": "test",
+    "field": "TOTAL_COST",
+    "n_eval": 159,
+    "n_err": 42,
+    "g1_yolo_miss": 16,
+    "g2_ocr_wrong": 19,
+    "g3_extract_norm": 7,
+    "top_group": "2_OCR_wrong",
+    "top3_examples": [
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013bomoz.jpg",
+        "gt": "149.585.00 Tong so tien thanh toan:",
+        "pred": "Tong so tien thanh toan:",
+        "ocr_matched": "Tong so tien thanh toan:"
+      },
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013cleap.jpg",
+        "gt": "222.000 TỔNG TIỀN PHẢI T.TOÁN",
+        "pred": "22.000",
+        "ocr_matched": "22.000 | TỜNG TIẾN PHẢI T. TOÁN"
+      },
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013cllbf.jpg",
+        "gt": "253.000 253.000 Tổng tiền:",
+        "pred": "253.000",
+        "ocr_matched": "253.000"
+      }
+    ]
+  },
+  "d_p3_full|test|TIMESTAMP": {
+    "config": "d_p3_full",
+    "split": "test",
+    "field": "TIMESTAMP",
+    "n_eval": 161,
+    "n_err": 35,
+    "g1_yolo_miss": 20,
+    "g2_ocr_wrong": 15,
+    "g3_extract_norm": 0,
+    "top_group": "1_YOLO_miss",
+    "top3_examples": [
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013aagqw.jpg",
+        "gt": "Ngày Giờ 01/08/2020 20:13",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      },
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013cllbf.jpg",
+        "gt": "Thời gian: 09:03 13/07/2020",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      },
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013unjxn.jpg",
+        "gt": "Ngày: 10/05/2020 (09:12",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      }
+    ]
+  },
+  "d_p3_full|test|ADDRESS": {
+    "config": "d_p3_full",
+    "split": "test",
+    "field": "ADDRESS",
+    "n_eval": 163,
+    "n_err": 33,
+    "g1_yolo_miss": 8,
+    "g2_ocr_wrong": 22,
+    "g3_extract_norm": 3,
+    "top_group": "2_OCR_wrong",
+    "top3_examples": [
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013dxngu.jpg",
+        "gt": "VM+ HNI CC Nàng Hương Số 583 Km9 đường Nguyễn Trãi P. Văn Quán, Q. Hà Đông, TP HN",
+        "pred": "Số 583 Km9 đường Nguyễn Trái P Văn Quán, Q, Hà Đồng, TP HN",
+        "ocr_matched": "Số 583 Km9 đường Nguyễn Trái | P Văn Quán, Q, Hà Đồng, TP HN"
+      },
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013jiksh.jpg",
+        "gt": "TP.Cẩm Phả, T.Quảng Ninh Tổ 8, Khu 3B, P. Cẩm Trung",
+        "pred": "019",
+        "ocr_matched": "019"
+      },
+      {
+        "image": "dataset_split/images/test/mcocr_public_145013sqona.jpg",
+        "gt": "248 Có Bi - Gio Lâm - Hà Nội",
+        "pred": "248 Phúc Anh Năm Hà Nội",
+        "ocr_matched": "248 Phúc Anh Năm Hà Nội"
+      }
+    ]
+  },
+  "a_p1_prime|B|TOTAL_COST": {
+    "config": "a_p1_prime",
+    "split": "B",
+    "field": "TOTAL_COST",
+    "n_eval": 16,
+    "n_err": 10,
+    "g1_yolo_miss": 7,
+    "g2_ocr_wrong": 2,
+    "g3_extract_norm": 1,
+    "top_group": "1_YOLO_miss",
+    "top3_examples": [
+      {
+        "image": "evaluation/set_b/hoadon10.jpg",
+        "gt": "81000",
+        "pred": "90,000",
+        "ocr_matched": ""
+      },
+      {
+        "image": "evaluation/set_b/hoadon11.jpg",
+        "gt": "210000",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      },
+      {
+        "image": "evaluation/set_b/hoadon15.jpg",
+        "gt": "73600",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      }
+    ]
+  },
+  "a_p1_prime|B|TIMESTAMP": {
+    "config": "a_p1_prime",
+    "split": "B",
+    "field": "TIMESTAMP",
+    "n_eval": 14,
+    "n_err": 8,
+    "g1_yolo_miss": 7,
+    "g2_ocr_wrong": 1,
+    "g3_extract_norm": 0,
+    "top_group": "1_YOLO_miss",
+    "top3_examples": [
+      {
+        "image": "evaluation/set_b/hoadon10.jpg",
+        "gt": "09/02/2025 10:06",
+        "pred": "81.000 d",
+        "ocr_matched": ""
+      },
+      {
+        "image": "evaluation/set_b/hoadon13.jpg",
+        "gt": "19:43:58 13-5-2026",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      },
+      {
+        "image": "evaluation/set_b/hoadon14.jpg",
+        "gt": "13/10/2026 16:10:23",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      }
+    ]
+  },
+  "a_p1_prime|B|ADDRESS": {
+    "config": "a_p1_prime",
+    "split": "B",
+    "field": "ADDRESS",
+    "n_eval": 7,
+    "n_err": 7,
+    "g1_yolo_miss": 4,
+    "g2_ocr_wrong": 3,
+    "g3_extract_norm": 0,
+    "top_group": "1_YOLO_miss",
+    "top3_examples": [
+      {
+        "image": "evaluation/set_b/hoadon10.jpg",
+        "gt": "Quảng Bình",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      },
+      {
+        "image": "evaluation/set_b/hoadon11.jpg",
+        "gt": "688 Trường Sa, P.15, Q.Phú Nhuận, Lô B007, chung cư Ngô Tất Tố, P.19, Q.Bình Thạnh, TP.HCM",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      },
+      {
+        "image": "evaluation/set_b/hoadon12.jpg",
+        "gt": "60 Tố Hữu, Phường Cam Ranh",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      }
+    ]
+  },
+  "d_p3_full|B|TOTAL_COST": {
+    "config": "d_p3_full",
+    "split": "B",
+    "field": "TOTAL_COST",
+    "n_eval": 16,
+    "n_err": 10,
+    "g1_yolo_miss": 7,
+    "g2_ocr_wrong": 2,
+    "g3_extract_norm": 1,
+    "top_group": "1_YOLO_miss",
+    "top3_examples": [
+      {
+        "image": "evaluation/set_b/hoadon10.jpg",
+        "gt": "81000",
+        "pred": "90,000",
+        "ocr_matched": ""
+      },
+      {
+        "image": "evaluation/set_b/hoadon11.jpg",
+        "gt": "210000",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      },
+      {
+        "image": "evaluation/set_b/hoadon15.jpg",
+        "gt": "73600",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      }
+    ]
+  },
+  "d_p3_full|B|TIMESTAMP": {
+    "config": "d_p3_full",
+    "split": "B",
+    "field": "TIMESTAMP",
+    "n_eval": 14,
+    "n_err": 8,
+    "g1_yolo_miss": 7,
+    "g2_ocr_wrong": 1,
+    "g3_extract_norm": 0,
+    "top_group": "1_YOLO_miss",
+    "top3_examples": [
+      {
+        "image": "evaluation/set_b/hoadon10.jpg",
+        "gt": "09/02/2025 10:06",
+        "pred": "81.000 d",
+        "ocr_matched": ""
+      },
+      {
+        "image": "evaluation/set_b/hoadon13.jpg",
+        "gt": "19:43:58 13-5-2026",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      },
+      {
+        "image": "evaluation/set_b/hoadon14.jpg",
+        "gt": "13/10/2026 16:10:23",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      }
+    ]
+  },
+  "d_p3_full|B|ADDRESS": {
+    "config": "d_p3_full",
+    "split": "B",
+    "field": "ADDRESS",
+    "n_eval": 7,
+    "n_err": 7,
+    "g1_yolo_miss": 4,
+    "g2_ocr_wrong": 3,
+    "g3_extract_norm": 0,
+    "top_group": "1_YOLO_miss",
+    "top3_examples": [
+      {
+        "image": "evaluation/set_b/hoadon10.jpg",
+        "gt": "Quảng Bình",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      },
+      {
+        "image": "evaluation/set_b/hoadon11.jpg",
+        "gt": "688 Trường Sa, P.15, Q.Phú Nhuận, Lô B007, chung cư Ngô Tất Tố, P.19, Q.Bình Thạnh, TP.HCM",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      },
+      {
+        "image": "evaluation/set_b/hoadon12.jpg",
+        "gt": "60 Tố Hữu, Phường Cam Ranh",
+        "pred": "Không tìm thấy",
+        "ocr_matched": ""
+      }
+    ]
+  }
+}

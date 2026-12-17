@@ -1,0 +1,274 @@
+﻿config,split,field,image,group,gt,pred,ocr_matched
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013aagqw.jpg,1_YOLO_miss,"Tổng cộng 2,442,000",Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013bldqx.jpg,1_YOLO_miss,000 66,Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013bomoz.jpg,2_OCR_wrong,149.585.00 Tong so tien thanh toan:,Không tìm thấy,Tong so tien thanh toan:
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013cleap.jpg,2_OCR_wrong,222.000 TỔNG TIỀN PHẢI T.TOÁN,22.000,22.000 | TỜNG TIẾN PHẢI T. TOÁN
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013cllbf.jpg,2_OCR_wrong,253.000 253.000 Tổng tiền:,253.000,253.000
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013egffi.jpg,2_OCR_wrong,"Cộng tiền hàng tiền hàng 240,000 240,000","240,000","Cộng tiến hàng | 240,000"
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013iijxa.jpg,2_OCR_wrong,TỔNG TIỀN PHẢI T.TOÁN 191.084,Không tìm thấy,TỔNG TIẾN PHẢI T.TOÁN
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013jiksh.jpg,2_OCR_wrong,TỔNG TIỀN PHẢI T.TOÁN,Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013jzyzz.jpg,2_OCR_wrong,"Tong so tien thanh toan: 27,291.20","27,291.200",Tong so tien thanh toan:
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013kacze.jpg,1_YOLO_miss,Giờ ma : 14-08-2020 21:31,"328,000",
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013qrpce.jpg,2_OCR_wrong,04 04 TAI QUAY 549.885 D,Không tìm thấy,TẠI QUẤY A
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013sqona.jpg,3_Extract_or_Norm,Khách phải trả,"29,000",Khách phải trả
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013sxjox.jpg,2_OCR_wrong,TỔNG TIỀN PHẢI T.TOÁN 131.800 131.800,131.800,TỔNG TIẾN PHẢI T. TOÁN | 131.800
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013tifph.jpg,3_Extract_or_Norm,Tong so tien thanh toan:,"14,000.000",Tong so tien thanh toan:
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013unjxn.jpg,2_OCR_wrong,65.000đ Tổng thanh toán,Không tìm thấy,1 | 1
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013vbjnr.jpg,1_YOLO_miss,Phải thu khách hàng:,Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013wokiq.jpg,3_Extract_or_Norm,"6,800.00 Tong so tien thanh toan:","6,800.000","6,800.00 | Tong so tien thanh toan:"
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013zhiwi.jpg,1_YOLO_miss,"55, 000 TOTAL",Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014aprcw.jpg,3_Extract_or_Norm,5.360.399 Tổng Tiến,5.396.399,5.360.399
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014bbnco.jpg,2_OCR_wrong,0.042.412 Tổng thanh toán,Không tìm thấy,tổng thanh toán
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014bxkli.jpg,1_YOLO_miss,"TOTAL 55, 000",Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014dkbzw.jpg,2_OCR_wrong,TỔNG TIỀN PHẢI T.TOÁN,Không tìm thấy,I
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014ebrwa.jpg,1_YOLO_miss,"78,500",Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014gmjkd.jpg,3_Extract_or_Norm,"Thành tiền: 85,000","8 85,000","Thành tiên: 85,000 | Thành tiên: 8"
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014heqey.jpg,2_OCR_wrong,Tong so tien thanh toan:,"38,774.000","Tong so tien thanh toan: 38,774.00"
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014igwbv.jpg,1_YOLO_miss,"3,342,000 Tổng cộng",Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014jizcq.jpg,2_OCR_wrong,2344375 VNĐ Tiền khách trả:,"234,375","234,375"
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014jpdxp.jpg,2_OCR_wrong,115.000đ Tống thanh toán,Không tìm thấy,I | 1
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014jpzwu.jpg,1_YOLO_miss,650000 Tổng thanh toán;,Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014ksyep.jpg,3_Extract_or_Norm,"14,000.00 Tong so tien thanh toan:","14,000.000","14,000.00 | Tong so tien thanh toan:"
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014lkccn.jpg,2_OCR_wrong,Tai Quấy. 16 8.671.929 0,18.671.929,TẠI QUẤY | 18.671.929 Đó
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014ncpxq.jpg,2_OCR_wrong,Thanh Toán 900000,90 000,Thanh Toán: | 90 000
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014nhvqt.jpg,1_YOLO_miss,1.430.000đ Tổng,Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014qcume.jpg,1_YOLO_miss,Tổng số thanh toán:,20.000,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014quwvb.jpg,3_Extract_or_Norm,"Tong so tien thanh toan: 18,200.00","18,200.000","Tong so tien thanh toan: | 18,200.00"
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014rijtj.jpg,1_YOLO_miss,43.500.00 Tổng tiền,Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014rsxlc.jpg,1_YOLO_miss,"1.300,000 Tống phải trái",Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014xooen.jpg,2_OCR_wrong,70.000đ Tổng thanh toán,Không tìm thấy,e | 1
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014yccar.jpg,1_YOLO_miss,"Tiền khách trả: 200,000","74,000",
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014yfnqu.jpg,1_YOLO_miss,"Tổng cộng: 28,000",Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014yibwb.jpg,2_OCR_wrong,"180,000đ Tổng thanh Loán",Không tìm thấy,I
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014yworm.jpg,1_YOLO_miss,33.212.050d Tổng số thanh toan,Không tìm thấy,
+a_p1_prime,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014ziulw.jpg,3_Extract_or_Norm,"81,140,00 Tong so tien thanh toan:","81,140.000","81,140.00 | Tong so tien thanh toan:"
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013aagqw.jpg,1_YOLO_miss,Ngày Giờ 01/08/2020 20:13,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013cllbf.jpg,1_YOLO_miss,Thời gian: 09:03 13/07/2020,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013dcdmv.jpg,2_OCR_wrong,09/08/2020 22:00,09/0B/2020-22 00,09/0B/2020-22 00
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013egffi.jpg,2_OCR_wrong,Ngày : 11-08-2020,Ngày: 11-08-2(020),Ngày: 11-08-2(020)
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013ifdaj.jpg,2_OCR_wrong,Ngày: 12/09/2020 16:02,Alchnioroomooso sena mark,Alchnioroomooso sena mark
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013isfbd.jpg,3_Extract_or_Norm,Ngày/ giờ vào: 05.10.2020 09.11,Ngày/ giờ ra:,Ngày/ giờ vào:
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013lkpwc.jpg,3_Extract_or_Norm,04.10.2020 13.19 Ngày/ giờ vào: 04.10.2020 13.21 Ngày giờ giờ ra:,Ngày/ giờ ra:,04.10.2020 13.19 | Ngày/ giờ vào: | 04.10.2020 13.21 | Ngày/ giờ ra:
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013mmpgk.jpg,2_OCR_wrong,13/08/2020 - 20 05,13/087 2020 - 20,13/087 2020 - 20
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013qrpce.jpg,2_OCR_wrong,13/08/2020 12:18:45 THỜI GIAN,138/220 12:18:45,138/220 12:18:45
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013unjxn.jpg,1_YOLO_miss,Ngày: 10/05/2020 (09:12,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013vbjnr.jpg,1_YOLO_miss,Ngày,010 guysbiss16,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013zhiwi.jpg,1_YOLO_miss,15/08/2020 02:41:09 PM,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014aprcw.jpg,1_YOLO_miss,NGÀY HỆ THỐNG: 13/08/2020 12:20,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014bbnco.jpg,1_YOLO_miss,NGÀY HỆ THỐNG: 07/06/2020 12:10,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014bpeci.jpg,2_OCR_wrong,Ngày 12/05/2020 08:23:04,NGAY:,NGAY: | 1205/820 | 68:23:04
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014foulc.jpg,2_OCR_wrong,Thời gian: 09:18:13 - 11/08/2020,3308/18/13,ĐT033308/18/13/1108/2020
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014hyfyd.jpg,2_OCR_wrong,13:06:2020 17:28:03,136/600 17:20:03,136/600 17:20:03
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014idsgm.jpg,2_OCR_wrong,Ngày,07/03/2020,07/03/2020 20:16:33
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014igwbv.jpg,1_YOLO_miss,Ngày Giờ 21/07/2020 19:17,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014jpzwu.jpg,1_YOLO_miss,Ngày 14 tháng 08 năm 2020,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014jqlcm.jpg,1_YOLO_miss,50.000đ Tổng thanh toán,08/08/2020,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014lkccn.jpg,2_OCR_wrong,12/08/2020 22:02:44 THỜI GIAN,120/620 2:2M,120/620 2:2M
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014ncpxq.jpg,2_OCR_wrong,Thời gian: 30:09:20 09:20 09:20,30.09.2020,Thời gian:30.09.2020 09.20
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014nhvqt.jpg,1_YOLO_miss,Giờ vào: 14-08-2020 20:39 Giờ ra: 14-08-2020 21:56,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014nxuwg.jpg,2_OCR_wrong,Ngày bán: 14/08/2020 08:17,Ngày bán:14/0B/2020 08:17,Ngày bán:14/0B/2020 08:17
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014pbtzz.jpg,2_OCR_wrong,Thời gian : 10/24 S4 - 13/08/2020,01053888328 ST GI08.020,01053888328 ST GI08.020
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014pyikk.jpg,1_YOLO_miss,NGÀY KINH DOANH: 10/08/2020,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014quwvb.jpg,1_YOLO_miss,Ngày: 23/09/2019 9:10:04,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014rijtj.jpg,1_YOLO_miss,13/08/2020 18:20,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014rsxlc.jpg,1_YOLO_miss,02/06/2020 19:01,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014udqjt.jpg,1_YOLO_miss,15/06/2020 NAM,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014wplip.jpg,2_OCR_wrong,Ngày bán: 12/08/2020 07:445,Ngày bán: 12/0B/2020 07:45,Ngày bán: 12/0B/2020 07:45
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014wscvw.jpg,1_YOLO_miss,Tổng cộng : 111.000,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014xooen.jpg,1_YOLO_miss,Ngày: 10/08/2020 (09:36,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014yfnqu.jpg,1_YOLO_miss,Ngày : 17/08/2020 - Giờ: 19:37,Không tìm thấy,
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014yryue.jpg,2_OCR_wrong,11/08/2020 11:21:33 NGÀY:,THU NGÂN:,13/08/2620 11:21:33
+a_p1_prime,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014zkxjr.jpg,1_YOLO_miss,Ngày: 21/05/2020 17:14:18,Không tìm thấy,
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145013aagqw.jpg,1_YOLO_miss,"Vincom Phạm Ngọc Thạch 2, Đường Phạm Ngọc Thạch Phường Trung Tự, Quận Đống Đa Thành phố Hà Nội",Không tìm thấy,
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145013bomoz.jpg,1_YOLO_miss,191 Quang Trung Q.9,Không tìm thấy,
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145013dxngu.jpg,2_OCR_wrong,"VM+ HNI CC Nàng Hương Số 583 Km9 đường Nguyễn Trãi P. Văn Quán, Q. Hà Đông, TP HN","Số 583 Km9 đường Nguyễn Trái P Văn Quán, Q, Hà Đồng, TP HN","Số 583 Km9 đường Nguyễn Trái | P Văn Quán, Q, Hà Đồng, TP HN"
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145013iijxa.jpg,3_Extract_or_Norm,"Số 112 Thanh Niên. P. Cẩm Thanh TP. Cẩm Phả, Quảng Ninh","VIM? QNH M2 Thanh Niên Số 112 Thanh Niên, P. Cầm Thành TP. Cảm Phả, Quảng Ninh","Số 112 Thanh Niên, P. Cầm Thành | TP. Cảm Phả, Quảng Ninh"
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145013jiksh.jpg,2_OCR_wrong,"TP.Cẩm Phả, T.Quảng Ninh Tổ 8, Khu 3B, P. Cẩm Trung",019,019
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145013jzyzz.jpg,3_Extract_or_Norm,"tai Khu do thi moi Van Phu,","ket hop dich vu tren o dat H-CT2 thuoc Du an Dau tu xay dung Khu nha o Hi Brand tai Khu do thi moi Van Phuy P. Phu La, 0, Ha Dong, Tp. Ha Noi",tai Khu do thi moi Van Phuy
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145013pnbza.jpg,3_Extract_or_Norm,ĐỊA CHỈ ĐẠI LÝ: TỔ 8 KHU 3B P.CẨM TRUNG CAM PHA QUANG NINH,TO 8 KHU 3B P CAM TRUNG ĐỊA CHỈ ĐÀI LÝ: CAM PHA QUANG NINH,ĐỊA CHỈ ĐÀI LÝ: | TO 8 KHU 3B P CAM TRUNG | CAM PHA QUANG NINH
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145013sqona.jpg,2_OCR_wrong,248 Có Bi - Gio Lâm - Hà Nội,248 Phúc Anh Năm Hà Nội,248 Phúc Anh Năm Hà Nội
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145013tifph.jpg,2_OCR_wrong,"Tang 1,SH42 - Toa K3, Cong trinh chung cu",Photographical,Photographical
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145013unjxn.jpg,2_OCR_wrong,104 Trần Phú - phường Cẩm Tây - Thành phố Cẩm Phả - Quảng Ninh,1,1
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145013wokiq.jpg,1_YOLO_miss,"Tang 1, SH 42 Toa K3 cong trinh chung cu ket hop dich vu tren o dat H-CT2 thuoc Du an Dau tu xay dung Khu nha o Hi Brand tai khu do thi moi Van Phu, P. Phu La, Q. Ha Dong, Tp Ha Noi",Không tìm thấy,
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145013zhiwi.jpg,1_YOLO_miss,"42 TRAN CAO VAN, P.6 Q.3, Tp. HCM",Không tìm thấy,
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014bpeci.jpg,2_OCR_wrong,ĐỊA CHỈ ĐẠI LÝ:,"ĐỊA GIÌ ĐẠI LY IN 8 NGÀY CẦN THÁNG CẦN NHƯ (NGƯỜI, NINH",ĐỊA GIÌ ĐẠI LY
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014bxkli.jpg,1_YOLO_miss,"42 TRAN CAO VAN, P.6 Q. 3, Tp. HCM",Không tìm thấy,
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014ebrwa.jpg,2_OCR_wrong,Chợ Sủi Phú Thị Gia Lâm,1,1
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014heqey.jpg,1_YOLO_miss,"Tang 1,SH42 - Toa K3, Cong trinh chung cu",Không tìm thấy,
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014hyfyd.jpg,2_OCR_wrong,"TỔ 8, KHU 18, P. Cẩm TRUNG, T","16 8 mi 38, p. cần thương,1","16 8 mi 38, p. cần thương,1"
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014igwbv.jpg,2_OCR_wrong,"Parkson Saigon Tourist 3581s - 45 đường Lê Thánh Tôn Phường Bến Nghé, Quận 1 Thành phố Hồ Chí Minh",35Bis - 45 đương lê thánh tôn,35Bis - 45 đương lê thánh tôn
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014jpdxp.jpg,2_OCR_wrong,104 Trần Phú - phường Cẩm Tây - Thành phố Cẩm Phả - Quảng Ninh,3,3
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014jpzwu.jpg,2_OCR_wrong,Địa chỉ: 102C1 Phạm Ngọc Thạch Phường Kim Liên - Quận Đống Đa Hà Nội,Địa chỉ: 102C1 Phám Ngọc Thạch,Địa chỉ: 102C1 Phám Ngọc Thạch
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014ksyep.jpg,2_OCR_wrong,"Tang 1,SH42 - Toa K3, Cong trinh chung cu ket hop dich vu tren o dat H-CT2 thuoc Du an Dau tu xay dung Khu nha o Hi Brand tai Khu do thi moi Van Phu, P. Phu La, Q. Ha Dong, Tp Ha Noi","036100000035 tai khu do thi moi van phu, Phu La, 0. Ha Dong, Tp Ha Noi","tai khu do thi moi van phu, | Phu La, 0. Ha Dong, Tp Ha Noi"
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014lkccn.jpg,2_OCR_wrong,ĐỊA CHỈ SỐ 1060-1062 TRẦN PHÚ. P.C,"SỐ 1000-102 THÊN HU,P.C","SỐ 1000-102 THÊN HU,P.C"
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014nhvqt.jpg,1_YOLO_miss,"Thành phố Hà Nội 153 Thuy Khuê, Quận Tây Hồ,","153 Thuy Khuê, Qung Ay Zô, Thành phố Hà Nội",
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014pxnrk.jpg,2_OCR_wrong,248 Cổ Bi - Gia Lâm - Hà Nội,248 Phúc Anh Năm Hà Nội,248 Phúc Anh Năm Hà Nội
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014quwvb.jpg,2_OCR_wrong,"Tang 1,SH42 - Toa K3, Cong trinh chung cu Du an Dau tu xay dung Khu nha o Hi Brand tai Khu do thi moi Van Phu, P. Phu La, Q.Ha Dong, Tp Ha Noi","RECONTENDED P. Phu La, 1, Ha Dong, Tp Ha Noi","P. Phu La, 1, Ha Dong, Tp Ha Noi"
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014rijtj.jpg,2_OCR_wrong,"Satrafoods 2B Đường Bình Lợi 2B Bình Lợi, Phường 13, Quận Bình Thạnh",Satrafoods 2B Đường Bình Lợi,Satrafoods 2B Đường Bình Lợi
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014rsxlc.jpg,2_OCR_wrong,"Địa chỉ: 11 Ngách 34 ngõ 61 Hoàng Cầu, ô chợ Dừa Đồng Đa, Hà Nội","61 Hoàng Cầu, ô chợ Dừa","61 Hoàng Cầu, ô chợ Dừa"
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014udqjt.jpg,2_OCR_wrong,"Tổ 8, khu 3B, P.Cẩm Trung ĐỊA CHỈ ĐẠI LÝ:",NÓ BU Đ TIỀN TRUNG ĐỊA CHỈ ĐẠI LÝ,ĐỊA CHỈ ĐẠI LÝ | NÓ BU Đ TIỀN TRUNG
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014wplip.jpg,2_OCR_wrong,"Số 112 Thanh Niên, P.Cẩm Thành TP Cẩm Bình, Quảng Ninh",VÀ CHIỆT THỊ NA Bỏ 112 Tinh Năm P Cầm Trê TR. Cam Phi Qung Và,Bỏ 112 Tinh Năm P Cầm Trê | TR. Cam Phi Qung Và
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014xooen.jpg,2_OCR_wrong,"104 Trần Phú , phường Cẩm Tây - Thành phố Cẩm Phả - Quảng Ninh",1,1
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014yfnqu.jpg,1_YOLO_miss,"8 Đường số 35, KDC Cát Lái, P.Cát Lái, Q2",Anel: 484-28-36360342 Fax: 784-28-36360342,
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014yibwb.jpg,2_OCR_wrong,104 Trần Phú - phường Cẩm Tây - Thành phố Cẩm Phả - Quảng Ninh,1,1
+a_p1_prime,test,ADDRESS,dataset_split/images/test/mcocr_public_145014ziulw.jpg,2_OCR_wrong,"Tang 1,SH42 - Toa K3, Cong trinh chung cu ket hop dich vu tren o dat H-CT2 thuoc Du an Dau tu xay dung Khu nha o Hi Brand tai khu do thi moi Van Phu, P. Phu La, Q. Ha Dong, Tp Ha Noi","Tang 1,SH42 - Toa K3, Cong trinh chung cu tai khu do thi moi van phu","Tang 1,SH42 - Toa K3, Cong trinh chung cu | tai khu do thi moi van phu"
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013aagqw.jpg,1_YOLO_miss,"Tổng cộng 2,442,000",Không tìm thấy,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013bldqx.jpg,1_YOLO_miss,000 66,Không tìm thấy,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013bomoz.jpg,2_OCR_wrong,149.585.00 Tong so tien thanh toan:,Tong so tien thanh toan:,Tong so tien thanh toan:
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013cleap.jpg,2_OCR_wrong,222.000 TỔNG TIỀN PHẢI T.TOÁN,22.000,22.000 | TỜNG TIẾN PHẢI T. TOÁN
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013cllbf.jpg,2_OCR_wrong,253.000 253.000 Tổng tiền:,253.000,253.000
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013egffi.jpg,2_OCR_wrong,"Cộng tiền hàng tiền hàng 240,000 240,000","240,000","Cộng tiến hàng | 240,000"
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013iijxa.jpg,2_OCR_wrong,TỔNG TIỀN PHẢI T.TOÁN 191.084,TỔNG TIẾN PHẢI T.TOÁN,TỔNG TIẾN PHẢI T.TOÁN
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013jiksh.jpg,2_OCR_wrong,TỔNG TIỀN PHẢI T.TOÁN,019 1 1,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013jzyzz.jpg,2_OCR_wrong,"Tong so tien thanh toan: 27,291.20","27,291.200",Tong so tien thanh toan:
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013kacze.jpg,1_YOLO_miss,Giờ ma : 14-08-2020 21:31,"328,000",
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013qrpce.jpg,2_OCR_wrong,04 04 TAI QUAY 549.885 D,TẠI QUẤY A,TẠI QUẤY A
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013sqona.jpg,3_Extract_or_Norm,Khách phải trả,"29,000",Khách phải trả
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013sxjox.jpg,2_OCR_wrong,TỔNG TIỀN PHẢI T.TOÁN 131.800 131.800,131.800,TỔNG TIẾN PHẢI T. TOÁN | 131.800
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013tifph.jpg,3_Extract_or_Norm,Tong so tien thanh toan:,"14,000.000",Tong so tien thanh toan:
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013unjxn.jpg,2_OCR_wrong,65.000đ Tổng thanh toán,1 1 I 1,1 | 1
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013vbjnr.jpg,1_YOLO_miss,Phải thu khách hàng:,010 guysbiss16,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013wokiq.jpg,3_Extract_or_Norm,"6,800.00 Tong so tien thanh toan:","6,800.000","6,800.00 | Tong so tien thanh toan:"
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145013zhiwi.jpg,1_YOLO_miss,"55, 000 TOTAL",Không tìm thấy,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014bbnco.jpg,2_OCR_wrong,0.042.412 Tổng thanh toán,tổng thanh toán,tổng thanh toán
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014bxkli.jpg,1_YOLO_miss,"TOTAL 55, 000",Không tìm thấy,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014dkbzw.jpg,2_OCR_wrong,TỔNG TIỀN PHẢI T.TOÁN,01 1 1 I,I
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014ebrwa.jpg,1_YOLO_miss,"78,500",1 1 I,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014gmjkd.jpg,3_Extract_or_Norm,"Thành tiền: 85,000","8 85,000","Thành tiên: 85,000 | Thành tiên: 8"
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014heqey.jpg,2_OCR_wrong,Tong so tien thanh toan:,"38,774.000","Tong so tien thanh toan: 38,774.00"
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014igwbv.jpg,1_YOLO_miss,"3,342,000 Tổng cộng",Không tìm thấy,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014jizcq.jpg,2_OCR_wrong,2344375 VNĐ Tiền khách trả:,"234,375","234,375"
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014jpdxp.jpg,2_OCR_wrong,115.000đ Tống thanh toán,I 3 1 1,I | 1
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014jpzwu.jpg,1_YOLO_miss,650000 Tổng thanh toán;,Không tìm thấy,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014ksyep.jpg,3_Extract_or_Norm,"14,000.00 Tong so tien thanh toan:","14,000.000","14,000.00 | Tong so tien thanh toan:"
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014lkccn.jpg,2_OCR_wrong,Tai Quấy. 16 8.671.929 0,18.671.929,TẠI QUẤY | 18.671.929 Đó
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014ncpxq.jpg,2_OCR_wrong,Thanh Toán 900000,90 000,Thanh Toán: | 90 000
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014nhvqt.jpg,1_YOLO_miss,1.430.000đ Tổng,Không tìm thấy,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014qcume.jpg,1_YOLO_miss,Tổng số thanh toán:,20.000,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014quwvb.jpg,3_Extract_or_Norm,"Tong so tien thanh toan: 18,200.00","18,200.000","Tong so tien thanh toan: | 18,200.00"
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014rijtj.jpg,1_YOLO_miss,43.500.00 Tổng tiền,Không tìm thấy,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014rsxlc.jpg,1_YOLO_miss,"1.300,000 Tống phải trái",Không tìm thấy,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014xooen.jpg,2_OCR_wrong,70.000đ Tổng thanh toán,e 1 1 1,e | 1
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014yccar.jpg,1_YOLO_miss,"Tiền khách trả: 200,000","74,000",
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014yfnqu.jpg,1_YOLO_miss,"Tổng cộng: 28,000",Không tìm thấy,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014yibwb.jpg,2_OCR_wrong,"180,000đ Tổng thanh Loán",I 1 1,I
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014yworm.jpg,1_YOLO_miss,33.212.050d Tổng số thanh toan,Không tìm thấy,
+d_p3_full,test,TOTAL_COST,dataset_split/images/test/mcocr_public_145014ziulw.jpg,3_Extract_or_Norm,"81,140,00 Tong so tien thanh toan:","81,140.000","81,140.00 | Tong so tien thanh toan:"
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013aagqw.jpg,1_YOLO_miss,Ngày Giờ 01/08/2020 20:13,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013cllbf.jpg,1_YOLO_miss,Thời gian: 09:03 13/07/2020,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013dcdmv.jpg,2_OCR_wrong,09/08/2020 22:00,09/0B/2020-22 00 -,09/0B/2020-22 00
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013egffi.jpg,2_OCR_wrong,Ngày : 11-08-2020,Ngày: 11-08-2(020),Ngày: 11-08-2(020)
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013ifdaj.jpg,2_OCR_wrong,Ngày: 12/09/2020 16:02,mark,Alchnioroomooso sena mark
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013mmpgk.jpg,2_OCR_wrong,13/08/2020 - 20 05,13/087 2020 - 20,13/087 2020 - 20
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013qrpce.jpg,2_OCR_wrong,13/08/2020 12:18:45 THỜI GIAN,138/220 12:18:45,138/220 12:18:45
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013unjxn.jpg,1_YOLO_miss,Ngày: 10/05/2020 (09:12,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013vbjnr.jpg,1_YOLO_miss,Ngày,010 guysbiss16,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145013zhiwi.jpg,1_YOLO_miss,15/08/2020 02:41:09 PM,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014aprcw.jpg,1_YOLO_miss,NGÀY HỆ THỐNG: 13/08/2020 12:20,5.396.399,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014bbnco.jpg,1_YOLO_miss,NGÀY HỆ THỐNG: 07/06/2020 12:10,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014bpeci.jpg,2_OCR_wrong,Ngày 12/05/2020 08:23:04,NGAY: 1205/820 68:23:04,NGAY: | 1205/820 | 68:23:04
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014foulc.jpg,2_OCR_wrong,Thời gian: 09:18:13 - 11/08/2020,3308/18/13,ĐT033308/18/13/1108/2020
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014hyfyd.jpg,2_OCR_wrong,13:06:2020 17:28:03,136/600 17:20:03 VỀ THỜI GIAN LỆ,136/600 17:20:03
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014idsgm.jpg,2_OCR_wrong,Ngày,07/03/2020,07/03/2020 20:16:33
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014igwbv.jpg,1_YOLO_miss,Ngày Giờ 21/07/2020 19:17,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014jpzwu.jpg,1_YOLO_miss,Ngày 14 tháng 08 năm 2020,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014jqlcm.jpg,1_YOLO_miss,50.000đ Tổng thanh toán,08/08/2020,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014lkccn.jpg,2_OCR_wrong,12/08/2020 22:02:44 THỜI GIAN,120/620 2:2M,120/620 2:2M
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014ncpxq.jpg,2_OCR_wrong,Thời gian: 30:09:20 09:20 09:20,30.09.2020,Thời gian:30.09.2020 09.20
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014nhvqt.jpg,1_YOLO_miss,Giờ vào: 14-08-2020 20:39 Giờ ra: 14-08-2020 21:56,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014nxuwg.jpg,2_OCR_wrong,Ngày bán: 14/08/2020 08:17,Ngày bán:14/0B/2020 08:17,Ngày bán:14/0B/2020 08:17
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014pbtzz.jpg,2_OCR_wrong,Thời gian : 10/24 S4 - 13/08/2020,01053888328 ST GI08.020,01053888328 ST GI08.020
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014pyikk.jpg,1_YOLO_miss,NGÀY KINH DOANH: 10/08/2020,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014quwvb.jpg,1_YOLO_miss,Ngày: 23/09/2019 9:10:04,"Tong 18,200.00",
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014rijtj.jpg,1_YOLO_miss,13/08/2020 18:20,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014rsxlc.jpg,1_YOLO_miss,02/06/2020 19:01,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014udqjt.jpg,1_YOLO_miss,15/06/2020 NAM,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014wplip.jpg,2_OCR_wrong,Ngày bán: 12/08/2020 07:445,Ngày bán: 12/0B/2020 07:45,Ngày bán: 12/0B/2020 07:45
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014wscvw.jpg,1_YOLO_miss,Tổng cộng : 111.000,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014xooen.jpg,1_YOLO_miss,Ngày: 10/08/2020 (09:36,Không tìm thấy,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014yfnqu.jpg,1_YOLO_miss,Ngày : 17/08/2020 - Giờ: 19:37,84-28-3636,
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014yryue.jpg,2_OCR_wrong,11/08/2020 11:21:33 NGÀY:,13/08/2620,13/08/2620 11:21:33
+d_p3_full,test,TIMESTAMP,dataset_split/images/test/mcocr_public_145014zkxjr.jpg,1_YOLO_miss,Ngày: 21/05/2020 17:14:18,Không tìm thấy,
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145013aagqw.jpg,1_YOLO_miss,"Vincom Phạm Ngọc Thạch 2, Đường Phạm Ngọc Thạch Phường Trung Tự, Quận Đống Đa Thành phố Hà Nội",Không tìm thấy,
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145013bomoz.jpg,1_YOLO_miss,191 Quang Trung Q.9,Không tìm thấy,
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145013dxngu.jpg,2_OCR_wrong,"VM+ HNI CC Nàng Hương Số 583 Km9 đường Nguyễn Trãi P. Văn Quán, Q. Hà Đông, TP HN","Số 583 Km9 đường Nguyễn Trái P Văn Quán, Q, Hà Đồng, TP HN","Số 583 Km9 đường Nguyễn Trái | P Văn Quán, Q, Hà Đồng, TP HN"
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145013ifdaj.jpg,3_Extract_or_Norm,Chợ Sủi Phú Thị Gia Lâm,Chợ Sủi Phú Thị Gia Lâm Alchnioroomooso sena,Chợ Sủi Phú Thị Gia Lâm
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145013iijxa.jpg,3_Extract_or_Norm,"Số 112 Thanh Niên. P. Cẩm Thanh TP. Cẩm Phả, Quảng Ninh","VIM? QNH M2 Thanh Niên Số 112 Thanh Niên, P. Cầm Thành TP. Cảm Phả, Quảng Ninh","Số 112 Thanh Niên, P. Cầm Thành | TP. Cảm Phả, Quảng Ninh"
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145013jiksh.jpg,2_OCR_wrong,"TP.Cẩm Phả, T.Quảng Ninh Tổ 8, Khu 3B, P. Cẩm Trung",019,019
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145013jzyzz.jpg,3_Extract_or_Norm,"tai Khu do thi moi Van Phu,","ket hop dich vu tren o dat H-CT2 thuoc Du an Dau tu xay dung Khu nha o Hi Brand tai Khu do thi moi Van Phuy P. Phu La, 0, Ha Dong, Tp. Ha Noi",tai Khu do thi moi Van Phuy
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145013sqona.jpg,2_OCR_wrong,248 Có Bi - Gio Lâm - Hà Nội,248 Phúc Anh Năm Hà Nội,248 Phúc Anh Năm Hà Nội
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145013tifph.jpg,2_OCR_wrong,"Tang 1,SH42 - Toa K3, Cong trinh chung cu","Co.0P Fodd Hn T,T K-Park",Photographical
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145013unjxn.jpg,2_OCR_wrong,104 Trần Phú - phường Cẩm Tây - Thành phố Cẩm Phả - Quảng Ninh,1,1
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145013wokiq.jpg,1_YOLO_miss,"Tang 1, SH 42 Toa K3 cong trinh chung cu ket hop dich vu tren o dat H-CT2 thuoc Du an Dau tu xay dung Khu nha o Hi Brand tai khu do thi moi Van Phu, P. Phu La, Q. Ha Dong, Tp Ha Noi",Consong Phường Thị Trường Thành Sau Thị Thị Thứ Thứ Thị Thứ Nhất Thuận Thị Thuận Thứ Nhấn Thứ Thuận Thứ Thuậng,
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145013zhiwi.jpg,1_YOLO_miss,"42 TRAN CAO VAN, P.6 Q.3, Tp. HCM",Không tìm thấy,
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014bpeci.jpg,2_OCR_wrong,ĐỊA CHỈ ĐẠI LÝ:,"UCK VINH KHI ANH HÌNH THỊ ĐỊA GIÌ ĐẠI LY IN 8 NGÀY CẦN THÁNG CẦN NHƯ (NGƯỜI, NINH",ĐỊA GIÌ ĐẠI LY
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014bxkli.jpg,1_YOLO_miss,"42 TRAN CAO VAN, P.6 Q. 3, Tp. HCM",Không tìm thấy,
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014ebrwa.jpg,2_OCR_wrong,Chợ Sủi Phú Thị Gia Lâm,1,1
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014heqey.jpg,1_YOLO_miss,"Tang 1,SH42 - Toa K3, Cong trinh chung cu",Không tìm thấy,
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014hyfyd.jpg,2_OCR_wrong,"TỔ 8, KHU 18, P. Cẩm TRUNG, T","16 8 mi 38, p. cần thương,1","16 8 mi 38, p. cần thương,1"
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014igwbv.jpg,2_OCR_wrong,"Parkson Saigon Tourist 3581s - 45 đường Lê Thánh Tôn Phường Bến Nghé, Quận 1 Thành phố Hồ Chí Minh",35Bis - 45 đương lê thánh tôn,35Bis - 45 đương lê thánh tôn
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014jpdxp.jpg,2_OCR_wrong,104 Trần Phú - phường Cẩm Tây - Thành phố Cẩm Phả - Quảng Ninh,3,3
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014jpzwu.jpg,2_OCR_wrong,Địa chỉ: 102C1 Phạm Ngọc Thạch Phường Kim Liên - Quận Đống Đa Hà Nội,Địa chỉ: 102C1 Phám Ngọc Thạch,Địa chỉ: 102C1 Phám Ngọc Thạch
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014ksyep.jpg,2_OCR_wrong,"Tang 1,SH42 - Toa K3, Cong trinh chung cu ket hop dich vu tren o dat H-CT2 thuoc Du an Dau tu xay dung Khu nha o Hi Brand tai Khu do thi moi Van Phu, P. Phu La, Q. Ha Dong, Tp Ha Noi","tai khu do thi moi van phu, Phu La, 0. Ha Dong, Tp Ha Noi","tai khu do thi moi van phu, | Phu La, 0. Ha Dong, Tp Ha Noi"
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014lkccn.jpg,2_OCR_wrong,ĐỊA CHỈ SỐ 1060-1062 TRẦN PHÚ. P.C,"SỐ 1000-102 THÊN HU,P.C","SỐ 1000-102 THÊN HU,P.C"
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014nhvqt.jpg,1_YOLO_miss,"Thành phố Hà Nội 153 Thuy Khuê, Quận Tây Hồ,","153 Thuy Khuê, Qung Ay Zô, Thành phố Hà Nội",
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014pxnrk.jpg,2_OCR_wrong,248 Cổ Bi - Gia Lâm - Hà Nội,248 Phúc Anh Năm Hà Nội,248 Phúc Anh Năm Hà Nội
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014quwvb.jpg,2_OCR_wrong,"Tang 1,SH42 - Toa K3, Cong trinh chung cu Du an Dau tu xay dung Khu nha o Hi Brand tai Khu do thi moi Van Phu, P. Phu La, Q.Ha Dong, Tp Ha Noi","P. Phu La, 1, Ha Dong, Tp Ha Noi","P. Phu La, 1, Ha Dong, Tp Ha Noi"
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014rijtj.jpg,2_OCR_wrong,"Satrafoods 2B Đường Bình Lợi 2B Bình Lợi, Phường 13, Quận Bình Thạnh",Satrafoods 2B Đường Bình Lợi,Satrafoods 2B Đường Bình Lợi
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014rsxlc.jpg,2_OCR_wrong,"Địa chỉ: 11 Ngách 34 ngõ 61 Hoàng Cầu, ô chợ Dừa Đồng Đa, Hà Nội","61 Hoàng Cầu, ô chợ Dừa","61 Hoàng Cầu, ô chợ Dừa"
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014udqjt.jpg,2_OCR_wrong,"Tổ 8, khu 3B, P.Cẩm Trung ĐỊA CHỈ ĐẠI LÝ:","TẾN A VER VINTABT, 4967 KINH ĐỊA CHỈ ĐẠI LÝ NÓ BU Đ TIỀN TRUNG",ĐỊA CHỈ ĐẠI LÝ | NÓ BU Đ TIỀN TRUNG
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014wplip.jpg,2_OCR_wrong,"Số 112 Thanh Niên, P.Cẩm Thành TP Cẩm Bình, Quảng Ninh",Bỏ 112 Tinh Năm P Cầm Trê TR. Cam Phi Qung Và,Bỏ 112 Tinh Năm P Cầm Trê | TR. Cam Phi Qung Và
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014xooen.jpg,2_OCR_wrong,"104 Trần Phú , phường Cẩm Tây - Thành phố Cẩm Phả - Quảng Ninh",1,1
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014yfnqu.jpg,1_YOLO_miss,"8 Đường số 35, KDC Cát Lái, P.Cát Lái, Q2",Anel: 484-28-36360342 Fax: 784-28-36360342,
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014yibwb.jpg,2_OCR_wrong,104 Trần Phú - phường Cẩm Tây - Thành phố Cẩm Phả - Quảng Ninh,1,1
+d_p3_full,test,ADDRESS,dataset_split/images/test/mcocr_public_145014ziulw.jpg,2_OCR_wrong,"Tang 1,SH42 - Toa K3, Cong trinh chung cu ket hop dich vu tren o dat H-CT2 thuoc Du an Dau tu xay dung Khu nha o Hi Brand tai khu do thi moi Van Phu, P. Phu La, Q. Ha Dong, Tp Ha Noi","Tang 1,SH42 - Toa K3, Cong trinh chung cu tai khu do thi moi van phu","Tang 1,SH42 - Toa K3, Cong trinh chung cu | tai khu do thi moi van phu"
+a_p1_prime,B,TOTAL_COST,evaluation/set_b/hoadon10.jpg,1_YOLO_miss,81000,"90,000",
+a_p1_prime,B,TOTAL_COST,evaluation/set_b/hoadon11.jpg,1_YOLO_miss,210000,Không tìm thấy,
+a_p1_prime,B,TOTAL_COST,evaluation/set_b/hoadon12.jpg,2_OCR_wrong,204000,Không tìm thấy,Tổng thanh toán
+a_p1_prime,B,TOTAL_COST,evaluation/set_b/hoadon15.jpg,1_YOLO_miss,73600,Không tìm thấy,
+a_p1_prime,B,TOTAL_COST,evaluation/set_b/hoadon2.jpg,1_YOLO_miss,187769,Không tìm thấy,
+a_p1_prime,B,TOTAL_COST,evaluation/set_b/hoadon3.jpg,2_OCR_wrong,11225000,Không tìm thấy,Tổng cộng
+a_p1_prime,B,TOTAL_COST,evaluation/set_b/hoadon4.jpg,1_YOLO_miss,2861040,Không tìm thấy,
+a_p1_prime,B,TOTAL_COST,evaluation/set_b/hoadon5.jpg,1_YOLO_miss,2095762,"155,241",
+a_p1_prime,B,TOTAL_COST,evaluation/set_b/hoadon8.jpg,1_YOLO_miss,1485000,Không tìm thấy,
+a_p1_prime,B,TOTAL_COST,evaluation/set_b/hoadon9.jpg,3_Extract_or_Norm,1490000,Không tìm thấy,"1,490,000"
+a_p1_prime,B,TIMESTAMP,evaluation/set_b/hoadon10.jpg,1_YOLO_miss,09/02/2025 10:06,81.000 d,
+a_p1_prime,B,TIMESTAMP,evaluation/set_b/hoadon13.jpg,1_YOLO_miss,19:43:58 13-5-2026,Không tìm thấy,
+a_p1_prime,B,TIMESTAMP,evaluation/set_b/hoadon14.jpg,1_YOLO_miss,13/10/2026 16:10:23,Không tìm thấy,
+a_p1_prime,B,TIMESTAMP,evaluation/set_b/hoadon15.jpg,1_YOLO_miss,13/10/2026 12:34,Không tìm thấy,
+a_p1_prime,B,TIMESTAMP,evaluation/set_b/hoadon16.jpg,1_YOLO_miss,13/10/2026 16:04,Không tìm thấy,
+a_p1_prime,B,TIMESTAMP,evaluation/set_b/hoadon2.jpg,1_YOLO_miss,23/04/2026 07:37,Không tìm thấy,
+a_p1_prime,B,TIMESTAMP,evaluation/set_b/hoadon4.jpg,1_YOLO_miss,19/05/2026 23:32,Không tìm thấy,
+a_p1_prime,B,TIMESTAMP,evaluation/set_b/hoadon8.jpg,2_OCR_wrong,24/01/2026 23:11,"010 va 22/101/2059,037","010 va 22/101/2059,037"
+a_p1_prime,B,ADDRESS,evaluation/set_b/hoadon1.jpg,2_OCR_wrong,"Số 14, Nguyễn Bình Khiêm, Phường Hai Bà Trưng, Hà Nội","PHƯỜNG 2. - 1 - 1977, 1 THÀNH THUYÊN THỊ THỊ THUYÊN","PHƯỜNG 2. - 1 - 1977, 1 THÀNH THUYÊN THỊ THỊ THUYÊN"
+a_p1_prime,B,ADDRESS,evaluation/set_b/hoadon10.jpg,1_YOLO_miss,Quảng Bình,Không tìm thấy,
+a_p1_prime,B,ADDRESS,evaluation/set_b/hoadon11.jpg,1_YOLO_miss,"688 Trường Sa, P.15, Q.Phú Nhuận, Lô B007, chung cư Ngô Tất Tố, P.19, Q.Bình Thạnh, TP.HCM",Không tìm thấy,
+a_p1_prime,B,ADDRESS,evaluation/set_b/hoadon12.jpg,1_YOLO_miss,"60 Tố Hữu, Phường Cam Ranh",Không tìm thấy,
+a_p1_prime,B,ADDRESS,evaluation/set_b/hoadon4.jpg,2_OCR_wrong,"707 Phan Văn Trị, Phường 7, Gò Vấp, Hồ Chí Minh, Việt Nam","Địa chỉ 781 TĐạt . 1 Phương 7, Gó Vớp, Hồ","Địa chỉ 781 TĐạt . 1 Phương 7, Gó Vớp, Hồ"
+a_p1_prime,B,ADDRESS,evaluation/set_b/hoadon6.jpg,1_YOLO_miss,28 Thảo Điền Q2,Không tìm thấy,
+a_p1_prime,B,ADDRESS,evaluation/set_b/hoadon8.jpg,2_OCR_wrong,"Nguyễn Tất Thành, Tam Kỳ, Quảng Nam",DELIOVERNIGHTBEER,DELIOVERNIGHTBEER
+d_p3_full,B,TOTAL_COST,evaluation/set_b/hoadon10.jpg,1_YOLO_miss,81000,"90,000",
+d_p3_full,B,TOTAL_COST,evaluation/set_b/hoadon11.jpg,1_YOLO_miss,210000,Không tìm thấy,
+d_p3_full,B,TOTAL_COST,evaluation/set_b/hoadon12.jpg,2_OCR_wrong,204000,Tổng thanh toán,Tổng thanh toán
+d_p3_full,B,TOTAL_COST,evaluation/set_b/hoadon15.jpg,1_YOLO_miss,73600,Không tìm thấy,
+d_p3_full,B,TOTAL_COST,evaluation/set_b/hoadon2.jpg,1_YOLO_miss,187769,Không tìm thấy,
+d_p3_full,B,TOTAL_COST,evaluation/set_b/hoadon3.jpg,2_OCR_wrong,11225000,Tổng cộng,Tổng cộng
+d_p3_full,B,TOTAL_COST,evaluation/set_b/hoadon4.jpg,1_YOLO_miss,2861040,Không tìm thấy,
+d_p3_full,B,TOTAL_COST,evaluation/set_b/hoadon5.jpg,1_YOLO_miss,2095762,"155,241",
+d_p3_full,B,TOTAL_COST,evaluation/set_b/hoadon8.jpg,1_YOLO_miss,1485000,Không tìm thấy,
+d_p3_full,B,TOTAL_COST,evaluation/set_b/hoadon9.jpg,3_Extract_or_Norm,1490000,"1,490,000 120,000","1,490,000"
+d_p3_full,B,TIMESTAMP,evaluation/set_b/hoadon10.jpg,1_YOLO_miss,09/02/2025 10:06,81.000 d,
+d_p3_full,B,TIMESTAMP,evaluation/set_b/hoadon13.jpg,1_YOLO_miss,19:43:58 13-5-2026,Không tìm thấy,
+d_p3_full,B,TIMESTAMP,evaluation/set_b/hoadon14.jpg,1_YOLO_miss,13/10/2026 16:10:23,Không tìm thấy,
+d_p3_full,B,TIMESTAMP,evaluation/set_b/hoadon15.jpg,1_YOLO_miss,13/10/2026 12:34,Không tìm thấy,
+d_p3_full,B,TIMESTAMP,evaluation/set_b/hoadon16.jpg,1_YOLO_miss,13/10/2026 16:04,Không tìm thấy,
+d_p3_full,B,TIMESTAMP,evaluation/set_b/hoadon2.jpg,1_YOLO_miss,23/04/2026 07:37,Không tìm thấy,
+d_p3_full,B,TIMESTAMP,evaluation/set_b/hoadon4.jpg,1_YOLO_miss,19/05/2026 23:32,Không tìm thấy,
+d_p3_full,B,TIMESTAMP,evaluation/set_b/hoadon8.jpg,2_OCR_wrong,24/01/2026 23:11,"010 va 22/101/2059,037","010 va 22/101/2059,037"
+d_p3_full,B,ADDRESS,evaluation/set_b/hoadon1.jpg,2_OCR_wrong,"Số 14, Nguyễn Bình Khiêm, Phường Hai Bà Trưng, Hà Nội","PHƯỜNG 2. - 1 - 1977, 1 THÀNH THUYÊN THỊ THỊ THUYÊN","PHƯỜNG 2. - 1 - 1977, 1 THÀNH THUYÊN THỊ THỊ THUYÊN"
+d_p3_full,B,ADDRESS,evaluation/set_b/hoadon10.jpg,1_YOLO_miss,Quảng Bình,Không tìm thấy,
+d_p3_full,B,ADDRESS,evaluation/set_b/hoadon11.jpg,1_YOLO_miss,"688 Trường Sa, P.15, Q.Phú Nhuận, Lô B007, chung cư Ngô Tất Tố, P.19, Q.Bình Thạnh, TP.HCM",Không tìm thấy,
+d_p3_full,B,ADDRESS,evaluation/set_b/hoadon12.jpg,1_YOLO_miss,"60 Tố Hữu, Phường Cam Ranh",Không tìm thấy,
+d_p3_full,B,ADDRESS,evaluation/set_b/hoadon4.jpg,2_OCR_wrong,"707 Phan Văn Trị, Phường 7, Gò Vấp, Hồ Chí Minh, Việt Nam","Địa chỉ 781 TĐạt . 1 Phương 7, Gó Vớp, Hồ","Địa chỉ 781 TĐạt . 1 Phương 7, Gó Vớp, Hồ"
+d_p3_full,B,ADDRESS,evaluation/set_b/hoadon6.jpg,1_YOLO_miss,28 Thảo Điền Q2,Không tìm thấy,
+d_p3_full,B,ADDRESS,evaluation/set_b/hoadon8.jpg,2_OCR_wrong,"Nguyễn Tất Thành, Tam Kỳ, Quảng Nam",DELIOVERNIGHTBEER,DELIOVERNIGHTBEER

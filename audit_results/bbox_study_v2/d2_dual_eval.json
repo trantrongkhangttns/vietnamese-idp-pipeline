@@ -1,0 +1,72 @@
+{
+  "full_set_a_170": {
+    "images": 170,
+    "gt_count": 955,
+    "class_aware_recall": 89.32,
+    "agnostic_recall": 89.95,
+    "by_class_ca": {
+      "SELLER": 94.08,
+      "ADDRESS": 94.39,
+      "TIMESTAMP": 82.65,
+      "TOTAL_COST": 86.23
+    },
+    "by_class_ag": {
+      "SELLER": 95.27,
+      "ADDRESS": 94.74,
+      "TIMESTAMP": 83.67,
+      "TOTAL_COST": 86.56
+    }
+  },
+  "clean_set_a_164": {
+    "images": 164,
+    "gt_count": 917,
+    "class_aware_recall": 88.88,
+    "agnostic_recall": 89.53,
+    "by_class_ca": {
+      "SELLER": 93.87,
+      "ADDRESS": 94.1,
+      "TIMESTAMP": 82.11,
+      "TOTAL_COST": 85.67
+    },
+    "by_class_ag": {
+      "SELLER": 95.09,
+      "ADDRESS": 94.46,
+      "TIMESTAMP": 83.16,
+      "TOTAL_COST": 86.01
+    }
+  },
+  "leaked_set_a_6": {
+    "images": 6,
+    "gt_count": 38,
+    "class_aware_recall": 100.0,
+    "agnostic_recall": 100.0,
+    "by_class_ca": {
+      "SELLER": 100.0,
+      "ADDRESS": 100.0,
+      "TIMESTAMP": 100.0,
+      "TOTAL_COST": 100.0
+    },
+    "by_class_ag": {
+      "SELLER": 100.0,
+      "ADDRESS": 100.0,
+      "TIMESTAMP": 100.0,
+      "TOTAL_COST": 100.0
+    }
+  },
+  "optimism_margin": {
+    "class_aware_diff": 0.44,
+    "agnostic_diff": 0.42,
+    "ca_by_class_diff": {
+      "SELLER": 0.21,
+      "ADDRESS": 0.29,
+      "TIMESTAMP": 0.54,
+      "TOTAL_COST": 0.56
+    },
+    "ag_by_class_diff": {
+      "SELLER": 0.18,
+      "ADDRESS": 0.28,
+      "TIMESTAMP": 0.51,
+      "TOTAL_COST": 0.55
+    }
+  }
+}

@@ -1,0 +1,20 @@
+# .dockerignore
+venv/
+dataset/
+mcocr_raw_data/
+ocr_dataset/
+new_receipts/
+new_receipts_labels/
+runs/
+train_receipt_ocr/
+valid_receipt_ocr/
+*.ipynb
+.ipynb_checkpoints/
+.git/
+.gitignore
+contact_sheet*.png
+debug*.jpg
+debug*.jpg
+*.jpg
+!weights/*.jpg
+README.md

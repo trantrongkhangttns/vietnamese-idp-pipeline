@@ -1,0 +1,76 @@
+{
+  "set_a_val": {
+    "total_images": 170,
+    "classes": {
+      "SELLER": {
+        "class_id": 0,
+        "images_with_class": 157,
+        "total_boxes": 169,
+        "avg_boxes_per_img": 1.076,
+        "images_ge_2_boxes": 12,
+        "pct_ge_2_boxes": 7.64
+      },
+      "ADDRESS": {
+        "class_id": 1,
+        "images_with_class": 157,
+        "total_boxes": 285,
+        "avg_boxes_per_img": 1.815,
+        "images_ge_2_boxes": 69,
+        "pct_ge_2_boxes": 43.95
+      },
+      "TIMESTAMP": {
+        "class_id": 2,
+        "images_with_class": 162,
+        "total_boxes": 196,
+        "avg_boxes_per_img": 1.21,
+        "images_ge_2_boxes": 19,
+        "pct_ge_2_boxes": 11.73
+      },
+      "TOTAL_COST": {
+        "class_id": 3,
+        "images_with_class": 165,
+        "total_boxes": 305,
+        "avg_boxes_per_img": 1.848,
+        "images_ge_2_boxes": 139,
+        "pct_ge_2_boxes": 84.24
+      }
+    }
+  },
+  "train": {
+    "total_images": 993,
+    "classes": {
+      "SELLER": {
+        "class_id": 0,
+        "images_with_class": 922,
+        "total_boxes": 1010,
+        "avg_boxes_per_img": 1.095,
+        "images_ge_2_boxes": 86,
+        "pct_ge_2_boxes": 9.33
+      },
+      "ADDRESS": {
+        "class_id": 1,
+        "images_with_class": 925,
+        "total_boxes": 1672,
+        "avg_boxes_per_img": 1.808,
+        "images_ge_2_boxes": 417,
+        "pct_ge_2_boxes": 45.08
+      },
+      "TIMESTAMP": {
+        "class_id": 2,
+        "images_with_class": 935,
+        "total_boxes": 1163,
+        "avg_boxes_per_img": 1.244,
+        "images_ge_2_boxes": 144,
+        "pct_ge_2_boxes": 15.4
+      },
+      "TOTAL_COST": {
+        "class_id": 3,
+        "images_with_class": 926,
+        "total_boxes": 1824,
+        "avg_boxes_per_img": 1.97,
+        "images_ge_2_boxes": 841,
+        "pct_ge_2_boxes": 90.82
+      }
+    }
+  }
+}

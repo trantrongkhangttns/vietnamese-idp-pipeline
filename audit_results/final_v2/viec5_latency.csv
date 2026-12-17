@@ -1,0 +1,11 @@
+mode,stage,mean_ms,median_ms,p95_ms
+a_p1_prime,yolo_ms,16.57,12.81,35.2
+a_p1_prime,vietocr_ms,600.72,581.62,983.33
+a_p1_prime,layoutlmv3_ms,0.0,0.0,0.0
+a_p1_prime,post_ms,0.05,0.05,0.05
+a_p1_prime,e2e_ms,617.34,595.81,1000.61
+d_p3_full,yolo_ms,21.55,21.7,34.07
+d_p3_full,vietocr_ms,980.4,992.2,1676.34
+d_p3_full,layoutlmv3_ms,90.8,91.28,125.47
+d_p3_full,post_ms,0.07,0.06,0.12
+d_p3_full,e2e_ms,1092.82,1100.17,1805.16

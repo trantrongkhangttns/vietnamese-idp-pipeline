@@ -1,0 +1,96 @@
+{
+  "statistics_set_a": {
+    "yolo_ci": [
+      89.34580053341126,
+      86.15364583333334,
+      92.44757706529127
+    ],
+    "dbnet_ci": [
+      97.0512237562833,
+      95.78546479586517,
+      98.24794707011202
+    ],
+    "paired": {
+      "y_better": 5,
+      "ties": 125,
+      "db_better": 40,
+      "n": 170
+    },
+    "wilcoxon": {
+      "stat": 77.5,
+      "p_val": 4.1545536397777656e-07
+    }
+  },
+  "statistics_set_b": {
+    "yolo_ci": [
+      63.448378282940304,
+      46.869791666666664,
+      78.26086956521739
+    ],
+    "dbnet_ci": [
+      6.0771733780608574,
+      1.4925373134328357,
+      11.866304072856057
+    ],
+    "paired": {
+      "y_better": 14,
+      "ties": 3,
+      "db_better": 0,
+      "n": 17
+    },
+    "wilcoxon": {
+      "stat": 0.0,
+      "p_val": 0.0008856140541564657
+    }
+  },
+  "architecture_comparison": [
+    {
+      "model": "YOLOv8n (5 ep)",
+      "params_m": 3.01,
+      "file_size_mb": 5.93,
+      "lat_mean_ms": 81.83,
+      "lat_med_ms": 45.48,
+      "lat_p95_ms": 326.96,
+      "set_a_rec": 77.3,
+      "set_a_prec": 87.1,
+      "set_b_rec": 9.2,
+      "set_b_prec": 22.2
+    },
+    {
+      "model": "YOLOv10n (5 ep)",
+      "params_m": 2.71,
+      "file_size_mb": 5.45,
+      "lat_mean_ms": 71.84,
+      "lat_med_ms": 50.36,
+      "lat_p95_ms": 192.5,
+      "set_a_rec": 78.8,
+      "set_a_prec": 84.8,
+      "set_b_rec": 13.8,
+      "set_b_prec": 19.1
+    },
+    {
+      "model": "YOLO11n (5 ep)",
+      "params_m": 2.59,
+      "file_size_mb": 5.19,
+      "lat_mean_ms": 71.33,
+      "lat_med_ms": 47.35,
+      "lat_p95_ms": 209.63,
+      "set_a_rec": 76.5,
+      "set_a_prec": 85.0,
+      "set_b_rec": 15.4,
+      "set_b_prec": 17.2
+    },
+    {
+      "model": "YOLO26n (FT 80 ep)",
+      "params_m": 2.51,
+      "file_size_mb": 5.11,
+      "lat_mean_ms": 81.43,
+      "lat_med_ms": 50.04,
+      "lat_p95_ms": 239.5,
+      "set_a_rec": 89.3,
+      "set_a_prec": 86.1,
+      "set_b_rec": 63.1,
+      "set_b_prec": 63.1
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "set_a": {
+    "set_name": "A (170 ảnh MC-OCR)",
+    "n_images": 170,
+    "total_gt": 955,
+    "counts": {
+      "yolo": 991,
+      "dbnet_raw": 19373,
+      "dbnet_kie": 3453
+    },
+    "pure_iou": {
+      "iou_0.3": {
+        "yolo_aware": {
+          "matched": 865,
+          "recall": 90.57591623036649,
+          "precision": 87.28557013118062
+        },
+        "yolo_agnostic": {
+          "matched": 870,
+          "recall": 91.09947643979058,
+          "precision": 87.79011099899093
+        },
+        "dbnet_raw": {
+          "matched": 403,
+          "recall": 42.19895287958116,
+          "precision": 2.080214731843287
+        },
+        "dbnet_kie_aware": {
+          "matched": 351,
+          "recall": 36.753926701570684,
+          "precision": 10.165073848827106
+        },
+        "dbnet_kie_agnostic": {
+          "matched": 353,
+          "recall": 36.96335078534032,
+          "precision": 10.222994497538371
+        },
+        "per_class_gt": {
+          "SELLER": 169,
+          "ADDRESS": 285,
+          "TIMESTAMP": 196,
+          "TOTAL_COST": 305
+        },
+        "yolo_class_hits": {
+          "SELLER": 162,
+          "ADDRESS": 271,
+          "TIMESTAMP": 163,
+          "TOTAL_COST": 269
+        },
+        "dbnet_kie_class_hits": {
+          "SELLER": 94,
+          "ADDRESS": 3,
+          "TIMESTAMP": 90,
+          "TOTAL_COST": 164
+        }
+      },
+      "iou_0.5": {
+        "yolo_aware": {
+          "matched": 853,
+          "recall": 89.31937172774869,
+          "precision": 86.07467204843591
+        },
+        "yolo_agnostic": {
+          "matched": 859,
+          "recall": 89.94764397905759,
+          "precision": 86.68012108980827
+        },
+        "dbnet_raw": {
+          "matched": 186,
+          "recall": 19.476439790575917,
+          "precision": 0.9600991070045941
+        },
+        "dbnet_kie_aware": {
+          "matched": 162,
+          "recall": 16.963350785340314,
+          "precision": 4.691572545612511
+        },
+        "dbnet_kie_agnostic": {
+          "matched": 162,
+          "recall": 16.963350785340314,
+          "precision": 4.691572545612511
+        },
+        "per_class_gt": {
+          "SELLER": 169,
+          "ADDRESS": 285,
+          "TIMESTAMP": 196,
+          "TOTAL_COST": 305
+        },
+        "yolo_class_hits": {
+          "SELLER": 159,
+          "ADDRESS": 269,
+          "TIMESTAMP": 162,
+          "TOTAL_COST": 263
+        },
+        "dbnet_kie_class_hits": {
+          "SELLER": 56,
+          "ADDRESS": 0,
+          "TIMESTAMP": 26,
+          "TOTAL_COST": 80
+        }
+      },
+      "iou_0.75": {
+        "yolo_aware": {
+          "matched": 762,
+          "recall": 79.79057591623037,
+          "precision": 76.8920282542886
+        },
+        "yolo_agnostic": {
+          "matched": 765,
+          "recall": 80.10471204188482,
+          "precision": 77.19475277497477
+        },
+        "dbnet_raw": {
+          "matched": 96,
+          "recall": 10.052356020942408,
+          "precision": 0.49553502297011304
+        },
+        "dbnet_kie_aware": {
+          "matched": 89,
+          "recall": 9.319371727748692,
+          "precision": 2.5774688676513176
+        },
+        "dbnet_kie_agnostic": {
+          "matched": 89,
+          "recall": 9.319371727748692,
+          "precision": 2.5774688676513176
+        },
+        "per_class_gt": {
+          "SELLER": 169,
+          "ADDRESS": 285,
+          "TIMESTAMP": 196,
+          "TOTAL_COST": 305
+        },
+        "yolo_class_hits": {
+          "SELLER": 149,
+          "ADDRESS": 244,
+          "TIMESTAMP": 147,
+          "TOTAL_COST": 222
+        },
+        "dbnet_kie_class_hits": {
+          "SELLER": 42,
+          "ADDRESS": 0,
+          "TIMESTAMP": 7,
+          "TOTAL_COST": 40
+        }
+      }
+    },
+    "region_coverage": {
+      "yolo_aware": {
+        "hit_coverage_80": 776,
+        "recall_coverage_80": 81.2565445026178,
+        "hit_merged_iou_50": 858,
+        "recall_merged_iou_50": 89.84293193717278,
+        "per_class_cov_hit": {
+          "SELLER": 146,
+          "ADDRESS": 248,
+          "TIMESTAMP": 152,
+          "TOTAL_COST": 230
+        },
+        "per_class_merged_hit": {
+          "SELLER": 159,
+          "ADDRESS": 270,
+          "TIMESTAMP": 162,
+          "TOTAL_COST": 267
+        }
+      },
+      "yolo_agnostic": {
+        "hit_coverage_80": 781,
+        "recall_coverage_80": 81.78010471204189,
+        "hit_merged_iou_50": 865,
+        "recall_merged_iou_50": 90.57591623036649,
+        "per_class_cov_hit": {
+          "SELLER": 147,
+          "ADDRESS": 250,
+          "TIMESTAMP": 153,
+          "TOTAL_COST": 231
+        },
+        "per_class_merged_hit": {
+          "SELLER": 161,
+          "ADDRESS": 272,
+          "TIMESTAMP": 164,
+          "TOTAL_COST": 268
+        }
+      },
+      "dbnet_raw": {
+        "hit_coverage_80": 208,
+        "recall_coverage_80": 21.780104712041883,
+        "hit_merged_iou_50": 927,
+        "recall_merged_iou_50": 97.06806282722513,
+        "per_class_cov_hit": {
+          "SELLER": 58,
+          "ADDRESS": 45,
+          "TIMESTAMP": 29,
+          "TOTAL_COST": 76
+        },
+        "per_class_merged_hit": {
+          "SELLER": 161,
+          "ADDRESS": 283,
+          "TIMESTAMP": 191,
+          "TOTAL_COST": 292
+        }
+      },
+      "dbnet_kie_aware": {
+        "hit_coverage_80": 185,
+        "recall_coverage_80": 19.3717277486911,
+        "hit_merged_iou_50": 802,
+        "recall_merged_iou_50": 83.97905759162305,
+        "per_class_cov_hit": {
+          "SELLER": 55,
+          "ADDRESS": 44,
+          "TIMESTAMP": 21,
+          "TOTAL_COST": 65
+        },
+        "per_class_merged_hit": {
+          "SELLER": 140,
+          "ADDRESS": 256,
+          "TIMESTAMP": 163,
+          "TOTAL_COST": 243
+        }
+      },
+      "dbnet_kie_agnostic": {
+        "hit_coverage_80": 185,
+        "recall_coverage_80": 19.3717277486911,
+        "hit_merged_iou_50": 808,
+        "recall_merged_iou_50": 84.60732984293193,
+        "per_class_cov_hit": {
+          "SELLER": 55,
+          "ADDRESS": 44,
+          "TIMESTAMP": 21,
+          "TOTAL_COST": 65
+        },
+        "per_class_merged_hit": {
+          "SELLER": 143,
+          "ADDRESS": 257,
+          "TIMESTAMP": 165,
+          "TOTAL_COST": 243
+        }
+      }
+    },
+    "inside_rates": {
+      "yolo": 99.69727547931383,
+      "dbnet_raw": 94.05874154751459,
+      "dbnet_kie": 99.36287286417608
+    }
+  },
+  "set_b": {
+    "set_name": "B (16 ảnh hóa đơn thực tế)",
+    "n_images": 17,
+    "total_gt": 65,
+    "counts": {
+      "yolo": 65,
+      "dbnet_raw": 1757,
+      "dbnet_kie": 192
+    },
+    "pure_iou": {
+      "iou_0.3": {
+        "yolo_aware": {
+          "matched": 41,
+          "recall": 63.07692307692307,
+          "precision": 63.07692307692307
+        },
+        "yolo_agnostic": {
+          "matched": 47,
+          "recall": 72.3076923076923,
+          "precision": 72.3076923076923
+        },
+        "dbnet_raw": {
+          "matched": 2,
+          "recall": 3.076923076923077,
+          "precision": 0.11383039271485487
+        },
+        "dbnet_kie_aware": {
+          "matched": 1,
+          "recall": 1.5384615384615385,
+          "precision": 0.5208333333333333
+        },
+        "dbnet_kie_agnostic": {
+          "matched": 1,
+          "recall": 1.5384615384615385,
+          "precision": 0.5208333333333333
+        },
+        "per_class_gt": {
+          "SELLER": 13,
+          "ADDRESS": 8,
+          "TIMESTAMP": 20,
+          "TOTAL_COST": 24
+        },
+        "yolo_class_hits": {
+          "SELLER": 4,
+          "ADDRESS": 3,
+          "TIMESTAMP": 17,
+          "TOTAL_COST": 17
+        },
+        "dbnet_kie_class_hits": {
+          "SELLER": 0,
+          "ADDRESS": 0,
+          "TIMESTAMP": 1,
+          "TOTAL_COST": 0
+        }
+      },
+      "iou_0.5": {
+        "yolo_aware": {
+          "matched": 41,
+          "recall": 63.07692307692307,
+          "precision": 63.07692307692307
+        },
+        "yolo_agnostic": {
+          "matched": 47,
+          "recall": 72.3076923076923,
+          "precision": 72.3076923076923
+        },
+        "dbnet_raw": {
+          "matched": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "dbnet_kie_aware": {
+          "matched": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "dbnet_kie_agnostic": {
+          "matched": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "per_class_gt": {
+          "SELLER": 13,
+          "ADDRESS": 8,
+          "TIMESTAMP": 20,
+          "TOTAL_COST": 24
+        },
+        "yolo_class_hits": {
+          "SELLER": 4,
+          "ADDRESS": 3,
+          "TIMESTAMP": 17,
+          "TOTAL_COST": 17
+        },
+        "dbnet_kie_class_hits": {
+          "SELLER": 0,
+          "ADDRESS": 0,
+          "TIMESTAMP": 0,
+          "TOTAL_COST": 0
+        }
+      },
+      "iou_0.75": {
+        "yolo_aware": {
+          "matched": 34,
+          "recall": 52.307692307692314,
+          "precision": 52.307692307692314
+        },
+        "yolo_agnostic": {
+          "matched": 38,
+          "recall": 58.46153846153847,
+          "precision": 58.46153846153847
+        },
+        "dbnet_raw": {
+          "matched": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "dbnet_kie_aware": {
+          "matched": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "dbnet_kie_agnostic": {
+          "matched": 0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "per_class_gt": {
+          "SELLER": 13,
+          "ADDRESS": 8,
+          "TIMESTAMP": 20,
+          "TOTAL_COST": 24
+        },
+        "yolo_class_hits": {
+          "SELLER": 4,
+          "ADDRESS": 2,
+          "TIMESTAMP": 16,
+          "TOTAL_COST": 12
+        },
+        "dbnet_kie_class_hits": {
+          "SELLER": 0,
+          "ADDRESS": 0,
+          "TIMESTAMP": 0,
+          "TOTAL_COST": 0
+        }
+      }
+    },
+    "region_coverage": {
+      "yolo_aware": {
+        "hit_coverage_80": 35,
+        "recall_coverage_80": 53.84615384615385,
+        "hit_merged_iou_50": 41,
+        "recall_merged_iou_50": 63.07692307692307,
+        "per_class_cov_hit": {
+          "SELLER": 4,
+          "ADDRESS": 3,
+          "TIMESTAMP": 14,
+          "TOTAL_COST": 14
+        },
+        "per_class_merged_hit": {
+          "SELLER": 4,
+          "ADDRESS": 3,
+          "TIMESTAMP": 17,
+          "TOTAL_COST": 17
+        }
+      },
+      "yolo_agnostic": {
+        "hit_coverage_80": 39,
+        "recall_coverage_80": 60.0,
+        "hit_merged_iou_50": 47,
+        "recall_merged_iou_50": 72.3076923076923,
+        "per_class_cov_hit": {
+          "SELLER": 6,
+          "ADDRESS": 5,
+          "TIMESTAMP": 14,
+          "TOTAL_COST": 14
+        },
+        "per_class_merged_hit": {
+          "SELLER": 8,
+          "ADDRESS": 5,
+          "TIMESTAMP": 17,
+          "TOTAL_COST": 17
+        }
+      },
+      "dbnet_raw": {
+        "hit_coverage_80": 1,
+        "recall_coverage_80": 1.5384615384615385,
+        "hit_merged_iou_50": 4,
+        "recall_merged_iou_50": 6.153846153846154,
+        "per_class_cov_hit": {
+          "SELLER": 0,
+          "ADDRESS": 0,
+          "TIMESTAMP": 1,
+          "TOTAL_COST": 0
+        },
+        "per_class_merged_hit": {
+          "SELLER": 0,
+          "ADDRESS": 0,
+          "TIMESTAMP": 2,
+          "TOTAL_COST": 2
+        }
+      },
+      "dbnet_kie_aware": {
+        "hit_coverage_80": 1,
+        "recall_coverage_80": 1.5384615384615385,
+        "hit_merged_iou_50": 1,
+        "recall_merged_iou_50": 1.5384615384615385,
+        "per_class_cov_hit": {
+          "SELLER": 0,
+          "ADDRESS": 0,
+          "TIMESTAMP": 1,
+          "TOTAL_COST": 0
+        },
+        "per_class_merged_hit": {
+          "SELLER": 0,
+          "ADDRESS": 0,
+          "TIMESTAMP": 1,
+          "TOTAL_COST": 0
+        }
+      },
+      "dbnet_kie_agnostic": {
+        "hit_coverage_80": 1,
+        "recall_coverage_80": 1.5384615384615385,
+        "hit_merged_iou_50": 2,
+        "recall_merged_iou_50": 3.076923076923077,
+        "per_class_cov_hit": {
+          "SELLER": 0,
+          "ADDRESS": 0,
+          "TIMESTAMP": 1,
+          "TOTAL_COST": 0
+        },
+        "per_class_merged_hit": {
+          "SELLER": 0,
+          "ADDRESS": 0,
+          "TIMESTAMP": 1,
+          "TOTAL_COST": 1
+        }
+      }
+    },
+    "inside_rates": {
+      "yolo": 90.76923076923077,
+      "dbnet_raw": 55.719977233921455,
+      "dbnet_kie": 55.729166666666664
+    }
+  },
+  "yolo_sweep_set_a": [
+    {
+      "conf": 0.1,
+      "pred": 1231,
+      "matched": 890,
+      "precision": 72.29894394800975,
+      "recall": 93.19371727748691,
+      "f1": 81.42726440988108
+    },
+    {
+      "conf": 0.2,
+      "pred": 1099,
+      "matched": 879,
+      "precision": 79.98180163785258,
+      "recall": 92.04188481675392,
+      "f1": 85.58909444985395
+    },
+    {
+      "conf": 0.3,
+      "pred": 1024,
+      "matched": 862,
+      "precision": 84.1796875,
+      "recall": 90.26178010471205,
+      "f1": 87.11470439615968
+    },
+    {
+      "conf": 0.35,
+      "pred": 991,
+      "matched": 853,
+      "precision": 86.07467204843591,
+      "recall": 89.31937172774869,
+      "f1": 87.66700924974305
+    },
+    {
+      "conf": 0.4,
+      "pred": 966,
+      "matched": 841,
+      "precision": 87.06004140786749,
+      "recall": 88.06282722513089,
+      "f1": 87.55856324830818
+    },
+    {
+      "conf": 0.5,
+      "pred": 913,
+      "matched": 817,
+      "precision": 89.48521358159913,
+      "recall": 85.54973821989529,
+      "f1": 87.47323340471092
+    },
+    {
+      "conf": 0.6,
+      "pred": 853,
+      "matched": 780,
+      "precision": 91.44196951934349,
+      "recall": 81.67539267015707,
+      "f1": 86.28318584070796
+    },
+    {
+      "conf": 0.7,
+      "pred": 752,
+      "matched": 706,
+      "precision": 93.88297872340425,
+      "recall": 73.92670157068063,
+      "f1": 82.71821909783246
+    },
+    {
+      "conf": 0.8,
+      "pred": 447,
+      "matched": 435,
+      "precision": 97.31543624161074,
+      "recall": 45.54973821989529,
+      "f1": 62.05420827389444
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+conf,config,n_images,total_acc_pct,total_n,timestamp_acc_pct,timestamp_n,seller_cer,seller_n,address_cer,address_n
+0.35,a_p1_prime,173,77.78,162,84.34,166,0.1732,164,0.2158,159
+0.35,d_p3_full,173,79.01,162,83.73,166,0.1691,164,0.2269,159
+0.5,a_p1_prime,173,77.78,162,83.13,166,0.1732,164,0.2236,159
+0.5,d_p3_full,173,80.25,162,82.53,166,0.1708,164,0.2308,159

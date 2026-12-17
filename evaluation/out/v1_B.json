@@ -1,0 +1,146 @@
+{
+ "hoadon1.jpg": {
+  "pred": {
+   "SELLER": "CHẢ CÁPHAN",
+   "ADDRESS": "VM+ QNH Tổ 1, khu Minh Tiến A",
+   "TIMESTAMP": "10/09/2025",
+   "TOTAL_COST": "1,120.000"
+  },
+  "sec": 2.2849647998809814
+ },
+ "hoadon2.jpg": {
+  "pred": {
+   "SELLER": "VinMart",
+   "ADDRESS": "ĐỊA CHỈ ĐẠI LÝ: DO CAM PHA, QUANG TIEN A",
+   "TIMESTAMP": null,
+   "TOTAL_COST": null
+  },
+  "sec": 0.9538090229034424
+ },
+ "hoadon3.jpg": {
+  "pred": {
+   "SELLER": null,
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": "11.225,000"
+  },
+  "sec": 0.3698127269744873
+ },
+ "hoadon4.jpg": {
+  "pred": {
+   "SELLER": "SIT ĐÁT PHẢN VĂN TRÚ",
+   "ADDRESS": "SIT ĐÁT PHAN VĂN TRÚ Địa chỉ Tông Tiền Phả, T.Quảng T. Ninh Hà TCN: Đ07 Phan Văn Trị, Phường 7.Q Dia chỉ To7 Phan Vinh Triện Phú, Co.o.op",
+   "TIMESTAMP": "Bàn: A14 - A1 - PVT",
+   "TOTAL_COST": null
+  },
+  "sec": 3.017260789871216
+ },
+ "hoadon5.jpg": {
+  "pred": {
+   "SELLER": null,
+   "ADDRESS": null,
+   "TIMESTAMP": "28/08/2025",
+   "TOTAL_COST": "1.884.000"
+  },
+  "sec": 1.5148181915283203
+ },
+ "hoadon6.jpg": {
+  "pred": {
+   "SELLER": "28 THẢO ĐIỀN 02",
+   "ADDRESS": null,
+   "TIMESTAMP": "SKY 14",
+   "TOTAL_COST": "1213"
+  },
+  "sec": 1.1115028858184814
+ },
+ "hoadon7.jpg": {
+  "pred": {
+   "SELLER": null,
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": "2.069.614"
+  },
+  "sec": 1.2995264530181885
+ },
+ "hoadon8.jpg": {
+  "pred": {
+   "SELLER": "VGH(VINH)",
+   "ADDRESS": "TP. Cẩm Phả, Quảng Ninh",
+   "TIMESTAMP": "Địa chỉ đại lê: 2020 12:06",
+   "TOTAL_COST": null
+  },
+  "sec": 1.0111675262451172
+ },
+ "hoadon9.jpg": {
+  "pred": {
+   "SELLER": "Binh Minh Oi",
+   "ADDRESS": null,
+   "TIMESTAMP": "24/02/2025",
+   "TOTAL_COST": "4 120.000"
+  },
+  "sec": 2.0909292697906494
+ },
+ "hoadon10.jpg": {
+  "pred": {
+   "SELLER": "Tachan Goffeend Ted",
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": null
+  },
+  "sec": 0.9157650470733643
+ },
+ "hoadon11.jpg": {
+  "pred": {
+   "SELLER": "Tiệm Chờ Múa Hồ",
+   "ADDRESS": "ĐC: 688 Truong sa, P.15, Q.Phú Nhuận, C92:Lê",
+   "TIMESTAMP": "28/06/2025",
+   "TOTAL_COST": "210,000"
+  },
+  "sec": 1.508267879486084
+ },
+ "hoadon12.jpg": {
+  "pred": {
+   "SELLER": "Busan Chicken",
+   "ADDRESS": "60 Tổ Hưu, P. Cẩm Ranh",
+   "TIMESTAMP": "01/12/2025",
+   "TOTAL_COST": "204,000"
+  },
+  "sec": 1.740978717803955
+ },
+ "hoadon13.jpg": {
+  "pred": {
+   "SELLER": "Số TẠI KhU MINH NIên Phú, A",
+   "ADDRESS": null,
+   "TIMESTAMP": "HOÁ Đơn BÁN HÀNG",
+   "TOTAL_COST": "53,000"
+  },
+  "sec": 1.1462066173553467
+ },
+ "hoadon14.jpg": {
+  "pred": {
+   "SELLER": "13/10/2026 16:10:23",
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": "105.000"
+  },
+  "sec": 0.8263096809387207
+ },
+ "hoadon15.jpg": {
+  "pred": {
+   "SELLER": null,
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": null
+  },
+  "sec": 0.015012741088867188
+ },
+ "hoadon16.jpg": {
+  "pred": {
+   "SELLER": "VinMart",
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": "60,000"
+  },
+  "sec": 0.27338743209838867
+ }
+}

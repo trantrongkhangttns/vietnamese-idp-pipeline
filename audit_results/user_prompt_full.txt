@@ -1,0 +1,75 @@
+<USER_REQUEST>
+Bạn là kỹ sư ML đang kiểm toán số liệu cho báo cáo đồ án "Trích xuất thông tin hóa đơn tiếng Việt (IDP)". 
+Báo cáo có nhiều số không khớp nhau vì được thêm dần qua các lần chạy. Nhiệm vụ của bạn là truy nguồn, đo lại trong cùng một điều kiện, 
+và báo cáo trung thực. KHÔNG sửa file báo cáo, KHÔNG sửa ground truth, KHÔNG chỉnh ngưỡng/luật để số đẹp hơn, 
+KHÔNG tinh chỉnh bất cứ thứ gì trên Tập B. Mọi kết quả mới ghi vào thư mục mới `audit_results/`, không ghi đè kết quả cũ.
+
+## Bối cảnh
+Bài toán: ảnh hóa đơn -> JSON 4 trường: SELLER, ADDRESS, TIMESTAMP, TOTAL_COST.
+Dữ liệu: Tập A (quen thuộc, từ MC-OCR; báo cáo ghi lúc 158 lúc 170 ảnh), Tập B (hóa đơn thực tế, 16 ảnh).
+Chỉ số: TOTAL_COST và TIMESTAMP = accuracy khớp chuỗi chính xác; SELLER và ADDRESS = CER (Levenshtein); tốc độ = giây/ảnh; 
+detector = Precision/Recall/F1 tại IoU>=0.5 và mAP50.
+Các pipeline:
+- P1 (V1): YOLO + VietOCR + gom nhóm MERGE/BEST + regex
+- P1' : YOLO26 (best_yolo26.pt) + VietOCR + luật (cột "YOLO26 (Pipeline V4)" trong bảng cũ, chưa rõ cấu hình)
+- P2 : DBNet++ + VietOCR + SDMG-R
+- P2h: P2 + Hybrid (Red Flag + heuristics cho TOTAL_COST)
+- P3 (V4): YOLO + Base VietOCR (vgg_transformer.pth) + LayoutLMv3 (script: evaluate_v4_pipeline.py, train_layoutlmv3_v4.py)
+
+## Bước 0: Kiểm kê (làm trước, chưa chạy gì nặng)
+Lập `audit_results/inventory.md` cho từng pipeline: script chạy, trọng số detector, trọng số VietOCR (base hay vietocr_finetuned.pth), 
+bộ trích xuất, file kết quả hiện có, ngày sửa gần nhất, git commit. Nói rõ file nào sinh ra con số nào trong báo cáo (nếu truy được).
+
+## Bước 1: Các mâu thuẫn cần giải thích (mỗi mục trả lời: nguồn con số, đúng/sai, giá trị đúng)
+1. Cột "YOLO26 (Pipeline V4)" trong bảng tổng hợp cho TOTAL_COST Tập B 50.0%, 1.19 s/ảnh, trong khi Pipeline V4 thật cho 43.8%, 1.02 s/ảnh. 
+   Cột đó thật sự là cấu hình nào (detector, OCR, extractor)?
+2. VietOCR: các số trong bảng chính (V1, YOLO26, DBNet++) được đo bằng vietocr_finetuned.pth hay Base? 
+   Báo cáo kết luận đã bỏ bản fine-tune do ảo giác (ví dụ tự điền tiền tố "VM+ QNH...").
+3. TIMESTAMP của DBNet++/SDMG-R trên Tập B: báo cáo ghi 64.3% ở một chỗ và 71.4% ở chỗ khác. Mỗi số ứng với phiên bản code/thời điểm nào?
+4. "27.65% hóa đơn trích xuất hoàn hảo, ghi là trên Tập B": Tập B chỉ có 16 ảnh nên không thể ra số này (47/170 = 27.65%). 
+   Xác định tập, mẫu số, và định nghĩa "hoàn hảo". Tính lại trên cả Tập A và Tập B. Nếu có số "~53% khi nới lỏng", nêu rõ luật nới lỏng.
+5. Số ảnh Tập A: đếm thực tế số ảnh, số ảnh có ground truth, số ảnh bị loại và lý do. 
+   Nêu rõ mẫu số dùng cho từng chỉ số (detector eval dùng 170? end-to-end dùng 158?). Với TIMESTAMP Tập B, mẫu số có phải 14 ảnh không (vì sao 2 ảnh bị loại)?
+6. Tốc độ detector YOLO: 5 ms/ảnh (Mục YOLOv8) vs 0.05 s (Mục so sánh YOLO/DBNet++). Đo lại: có/không tính tiền xử lý, GPU/CPU, warm-up. 
+   Giải thích vì sao tốc độ pipeline khác nhau giữa các bảng (0.50 / 1.19 / 1.02 / 2.44 s/ảnh): phần cứng, warm-up, trung bình hay trung vị, có tính load model không.
+7. Tên detector: báo cáo gọi "YOLOv8" ở phần V1 nhưng "YOLO26 / best_yolo26.pt" ở nơi khác. Xác nhận kiến trúc thật của best_yolo26.pt 
+   ("train-11" là run thứ 11 hay là YOLO11?), dữ liệu train, và các cột YOLOv8/YOLOv10/YOLO11/YOLO26 (FT) ở bảng so sánh phiên bản dùng trọng số nào 
+   (pretrained COCO, transfer learning, hay fine-tune). Nguồn của mAP50 85.38% và AP vùng nhỏ 44.6%.
+8. Câu "DBNet++ tìm số box gấp ~20 lần YOLO (~110 vs 5-6 box/ảnh)" so với bảng có 3.453 box (vùng KIE) vs 991 box (~3.5 lần). 
+   Tính số box/ảnh THÔ và số box/ảnh SAU lọc KIE cho cả hai detector trên Tập A và B, để sửa câu cho đúng.
+9. LayoutLMv3 F1 = 0.9987, eval loss 0.0003: đo trên tập nào (synthetic cùng phân phối với train hay dữ liệu thật)? 
+   Kiểm tra rò rỉ dữ liệu giữa train/test. Nếu có thể, đo token-level F1 của LayoutLMv3 trên ground truth thật của Tập A/B 
+   (box lấy từ YOLO hoặc từ ground truth, nói rõ cách nào).
+
+## Bước 2: Chạy lại thống nhất
+Chạy P1, P1', P2, P2h, P3 trên CẢ Tập A và Tập B với MỘT giao thức duy nhất: cùng ảnh, cùng ground truth, cùng hàm chuẩn hóa/so khớp, 
+cùng phần cứng, cùng seed. Chạy VietOCR Base làm cấu hình chính; nếu có bản fine-tune thì chạy thêm để so sánh (ghi rõ là cấu hình phụ).
+Đặc biệt phải có kết quả P3 (V4) trên Tập A, hiện đang thiếu. Ghi lại tốc độ (mean, median, p95) sau warm-up.
+Với mỗi chỉ số, in kèm mẫu số (n ảnh được chấm) và khoảng tin cậy (Wilson cho accuracy; bootstrap cho CER) vì Tập B rất nhỏ.
+
+## Sản phẩm bàn giao
+- audit_results/per_image.csv: mỗi dòng = (pipeline, tập, ảnh, trường, dự đoán, ground truth, đúng/sai hoặc CER).
+- audit_results/summary.md gồm:
+  a) Bảng so sánh tổng hợp cuối: cột = P1, P1', P2, P2h, P3; hàng = TOTAL_COST acc, TIMESTAMP acc, SELLER CER, ADDRESS CER, tốc độ, cho Tập A và Tập B, kèm mẫu số và CI.
+  b) Bảng đối chiếu: mỗi con số trong báo cáo cũ -> số đo lại -> kết luận (khớp / lệch / không tái lập được) -> nguyên nhân.
+  c) Trả lời cho từng mục 1-9 ở Bước 1.
+  d) Danh sách việc cần tôi quyết định (ví dụ: chọn số nào làm số chính thức).
+- Mọi lệnh đã chạy, git commit, hash trọng số, phiên bản thư viện, phần cứng.
+Nếu không tái lập được một con số cũ, hãy nói thẳng là không tái lập được thay vì suy đoán. Nếu một yêu cầu không làm được vì thiếu dữ liệu hoặc trọng số, nêu rõ thiếu gì.
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-10T17:09:31+07:00.
+
+The user's current state is as follows:
+Active Document: c:\Users\Tran Khang\repos\Vietnamese_IDP_Pipeline\check_v2.py (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 113
+Other open documents:
+- c:\Users\Tran Khang\repos\Vietnamese_IDP_Pipeline\COLAB_GUIDE_V4_MIXED.md (LANGUAGE_UNSPECIFIED)
+- c:\Users\Tran Khang\repos\Vietnamese_IDP_Pipeline\mmocr_repo\run_e2e_test.py (LANGUAGE_UNSPECIFIED)
+- c:\Users\Tran Khang\repos\Vietnamese_IDP_Pipeline\mmocr_repo\batch_e2e_test.py (LANGUAGE_UNSPECIFIED)
+- c:\Users\Tran Khang\repos\Vietnamese_IDP_Pipeline\mmocr_repo\print_detailed_kie.py (LANGUAGE_UNSPECIFIED)
+- c:\Users\Tran Khang\repos\Vietnamese_IDP_Pipeline\mmocr_repo\final_e2e_pipeline.py (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>
+<USER_SETTINGS_CHANGE>
+The user changed setting `Model Selection` from Gemini 3.8 Flash (Medium) to Gemini 3.8 Flash (High). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string.
+</USER_SETTINGS_CHANGE>

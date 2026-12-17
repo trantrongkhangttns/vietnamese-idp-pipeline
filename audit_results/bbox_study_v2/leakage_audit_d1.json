@@ -1,0 +1,84 @@
+{
+  "vietocr": {
+    "model_file": "weights/vietocr_finetuned.pth",
+    "dataset_source": "ocr_dataset/ (cropped text lines from MC-OCR)",
+    "train_lines_count": 5609,
+    "val_lines_count": 945,
+    "train_source_images_count": 983,
+    "val_source_images_count": 170,
+    "set_a_leakage": {
+      "in_train_count": 0,
+      "in_val_count": 170,
+      "is_clean_from_train": true,
+      "note": "170 ảnh Tập A là validation split của VietOCR. 0 ảnh Tập A nằm trong Train."
+    },
+    "set_b_leakage": {
+      "in_train_count": 0,
+      "is_clean_from_train": true,
+      "note": "Tập B (evaluation/set_b) không có bất kỳ dòng chữ nào trong tập train của VietOCR."
+    },
+    "hd_leakage": {
+      "in_train_count": 0,
+      "note": "dataset/Hd không có dòng chữ nào trong ocr_dataset."
+    },
+    "report_impact": "VietOCR fine-tune bị overfit theo mẫu chuỗi MC-OCR nên trong Pipeline V4 đã bị loại bỏ, quay về VietOCR seq2seq pretrained gốc."
+  },
+  "sdmgr": {
+    "model_file": "work_dirs/sdmgr_mcocr/epoch_60.pth",
+    "dataset_source": "dataset_v2/kie/ (wildreceipt_train.txt: 993 imgs, wildreceipt_val.txt: 172 imgs)",
+    "set_a_leakage": {
+      "in_train_count": 0,
+      "in_val_count": 170,
+      "is_clean_from_train": true,
+      "note": "Tập A (170 ảnh) không có ảnh nào trong SDMG-R Train, toàn bộ 170 ảnh nằm trong Val."
+    },
+    "set_b_leakage": {
+      "in_train_count": 0,
+      "in_val_count": 0,
+      "is_clean": true,
+      "note": "Tập B (evaluation/set_b, 16 ảnh) hoàn toàn sạch, 0 ảnh trong Train hay Val của SDMG-R."
+    },
+    "hd_leakage": {
+      "in_train_count": 10,
+      "in_val_count": 2,
+      "train_images": [
+        "hoadon.jpg",
+        "hoadon12.jpg",
+        "hoadon14.jpg",
+        "hoadon16.jpg",
+        "hoadon17.jpg",
+        "hoadon2.jpg",
+        "hoadon3.jpg",
+        "hoadon4.jpg",
+        "hoadon8.jpg",
+        "hoan7.jpg"
+      ],
+      "val_images": [
+        "hoadon13.jpg",
+        "hoadon15.jpg"
+      ],
+      "note": "10 ảnh dataset/Hd bị rò rỉ vào train (hoadon, hoadon2, 3, 4, 7, 8, 12, 14, 16, 17), 2 ảnh vào val (hoadon13, 15)."
+    },
+    "report_impact": "Kết quả SDMG-R (Pipeline V2, V3) trên Tập A là đo trên tập val. Trên Tập B (evaluation/set_b) là unseen test hoàn toàn công bằng."
+  },
+  "dbnetpp": {
+    "checkpoint": "dbnetpp_resnet50-oclip_fpnc_1200e_icdar2015_20221101_124139-4ecb39ac.pth",
+    "is_finetuned": false,
+    "pretrained_source": "OpenMMLab MMOCR official checkpoint pretrained on ICDAR 2015",
+    "set_a_leakage": "Hoàn toàn không có rò rỉ (0 ảnh)",
+    "set_b_leakage": "Hoàn toàn không có rò rỉ (0 ảnh)",
+    "hd_leakage": "Hoàn toàn không có rò rỉ (0 ảnh)",
+    "report_impact": "DBNet++ là mô hình Zero-shot/Pretrained thuần túy đối với bài toán hóa đơn tiếng Việt."
+  },
+  "layoutlmv3_v4": {
+    "model_file": "best_model (saved after train_layoutlmv3_v4.py)",
+    "dataset_source": "dataset_v4/hf_data/ (train.jsonl: 9,000 mẫu, val.jsonl: 1,000 mẫu)",
+    "dataset_composition": "100% Synthetic images generated via Pillow, Faker('vi_VN'), Albumentations",
+    "real_images_mixed": false,
+    "total_generated_images": 10000,
+    "set_a_leakage": "Hoàn toàn không có (0 ảnh)",
+    "set_b_leakage": "Hoàn toàn không có (0 ảnh)",
+    "hd_leakage": "Hoàn toàn không có (0 ảnh)",
+    "report_impact": "LayoutLMv3 V4 học trên dữ liệu nhân tạo, không hề thấy ảnh hay văn bản thật của Tập A hay Tập B trước khi test."
+  }
+}

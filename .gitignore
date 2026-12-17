@@ -1,0 +1,68 @@
+# Môi trường ảo, IDE & hệ thống
+venv/
+.venv/
+node_modules/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Bí mật / biến môi trường
+.env
+.env.*
+*.pem
+*.key
+
+# Cache, log & cờ trạng thái
+__pycache__/
+*.pyc
+*.pyo
+*.cache
+*.flag
+*.log
+
+# Dữ liệu huấn luyện & kiểm thử lớn
+dataset/
+dataset_v2/
+dataset_v3/
+dataset_v4/
+dataset_v4_mixed/
+dataset_split/
+mcocr_raw_data/
+ocr_dataset/
+train_receipt_ocr/
+valid_receipt_ocr/
+*.mdb
+
+# Model weights & checkpoint nặng
+best_model/
+runs/
+runs_v2/
+weights/
+work_dirs/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+*.zip
+
+# Mã nguồn phụ / repo ngoài & thư mục tạm / debug
+mmocr_repo/
+_archive/
+uploads/
+scratch/
+api_temp_dir/
+debug_pretrained/
+debug_v1_stage1/
+debug_v2/
+debug_v2_low/
+debug_v2_ultra_low/
+result_*.jpg
+test.jpg
+
+# Giữ lại ảnh nhỏ phục vụ Demo & Báo cáo
+!demo_examples/
+!demo_examples/*.jpg
+!audit_results/**/figures/*.png

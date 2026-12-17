@@ -1,0 +1,146 @@
+{
+ "hoadon1.jpg": {
+  "pred": {
+   "SELLER": "CHẢ CÁ PHAN",
+   "ADDRESS": "ĐC. Số 14 Nguyễn Bình Khiêm",
+   "TIMESTAMP": "18/09/2025",
+   "TOTAL_COST": "1,120,000"
+  },
+  "sec": 7.972637600003509
+ },
+ "hoadon10.jpg": {
+  "pred": {
+   "SELLER": "Tachan Coffee a Tea",
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": "90,000"
+  },
+  "sec": 4.224588099983521
+ },
+ "hoadon11.jpg": {
+  "pred": {
+   "SELLER": "Tiệm Chè Mùa Hè",
+   "ADDRESS": "ĐC: CS1: 688 Truong Sa, P.15, 0.Phú Nhuận, CS2: Lô",
+   "TIMESTAMP": "28/06/2025",
+   "TOTAL_COST": "210,000"
+  },
+  "sec": 7.967597400012892
+ },
+ "hoadon12.jpg": {
+  "pred": {
+   "SELLER": "Busan Chicken",
+   "ADDRESS": "60 Tố Hữu, P Cam Ranh",
+   "TIMESTAMP": "01/12/2025",
+   "TOTAL_COST": "204.000"
+  },
+  "sec": 7.305874700017739
+ },
+ "hoadon13.jpg": {
+  "pred": {
+   "SELLER": "Đó Tại Khoản BIDV: 834954388",
+   "ADDRESS": null,
+   "TIMESTAMP": "HÓA ĐƠN BÁN HÀNG",
+   "TOTAL_COST": "53,000"
+  },
+  "sec": 5.97951770000509
+ },
+ "hoadon14.jpg": {
+  "pred": {
+   "SELLER": "13/10/2026 16:10:23",
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": "105,000"
+  },
+  "sec": 4.576442199992016
+ },
+ "hoadon15.jpg": {
+  "pred": {
+   "SELLER": null,
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": null
+  },
+  "sec": 0.17116560001159087
+ },
+ "hoadon16.jpg": {
+  "pred": {
+   "SELLER": "WinMart?",
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": "60,000"
+  },
+  "sec": 1.9973269999900367
+ },
+ "hoadon2.jpg": {
+  "pred": {
+   "SELLER": "Winmart",
+   "ADDRESS": "PHIEUTIMAN 201042025 HIẾU TÍNH TIẾN",
+   "TIMESTAMP": null,
+   "TOTAL_COST": null
+  },
+  "sec": 3.966212800005451
+ },
+ "hoadon3.jpg": {
+  "pred": {
+   "SELLER": null,
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": "11,225,000"
+  },
+  "sec": 1.7450975999818183
+ },
+ "hoadon4.jpg": {
+  "pred": {
+   "SELLER": "SÍT ĐÁT - PHAN VĂN TRỊ",
+   "ADDRESS": "SÍT ĐÁT - PHAN VĂN TRỊ Dia chỉ 78/TĐần T... 11, Phương 7, Gó Viíp, Hà Chỉ 707 Phan Văn Trị, Phường 7, Giang Địa chỉ: 707 Phạn Văn Trị, Phường 7, Go Vip",
+   "TIMESTAMP": "Bàn: A1 4 - A1 - PVT",
+   "TOTAL_COST": null
+  },
+  "sec": 16.733214000007138
+ },
+ "hoadon5.jpg": {
+  "pred": {
+   "SELLER": null,
+   "ADDRESS": null,
+   "TIMESTAMP": "23/06/2025",
+   "TOTAL_COST": "1,884,000"
+  },
+  "sec": 6.320162199990591
+ },
+ "hoadon6.jpg": {
+  "pred": {
+   "SELLER": "28 THÁO ĐIỀN Q2",
+   "ADDRESS": null,
+   "TIMESTAMP": "- sky 14",
+   "TOTAL_COST": "1.213"
+  },
+  "sec": 5.109911900013685
+ },
+ "hoadon7.jpg": {
+  "pred": {
+   "SELLER": null,
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": "2.069.6144"
+  },
+  "sec": 3.6746771999751218
+ },
+ "hoadon8.jpg": {
+  "pred": {
+   "SELLER": "OVERNIGHTBEER",
+   "ADDRESS": "DO.NOVERNIGHTDEER",
+   "TIMESTAMP": "GIỜ VÀO, 2010.2017,7,00",
+   "TOTAL_COST": null
+  },
+  "sec": 4.848933400004171
+ },
+ "hoadon9.jpg": {
+  "pred": {
+   "SELLER": "By Binh Minh Oi",
+   "ADDRESS": null,
+   "TIMESTAMP": "24/02/2025",
+   "TOTAL_COST": "1,490,000"
+  },
+  "sec": 7.944530900014797
+ }
+}

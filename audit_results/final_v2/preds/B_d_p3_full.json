@@ -1,0 +1,602 @@
+{
+  "hoadon1.jpg": {
+    "pred": {
+      "SELLER": "CHẢ CÁ PHAN",
+      "ADDRESS": "PHƯỜNG 2. - 1 - 1977, 1 THÀNH THUYÊN THỊ THỊ THUYÊN",
+      "TIMESTAMP": "18/09/2025",
+      "TOTAL_COST": "1,120,000",
+      "TOTAL_COST_RAW": "Tổng Cộng: 1,120,000"
+    },
+    "gt": {
+      "SELLER": "Chả Cá Phan",
+      "ADDRESS": "Số 14, Nguyễn Bình Khiêm, Phường Hai Bà Trưng, Hà Nội",
+      "TIMESTAMP": "18/09/2025 11:35",
+      "TOTAL_COST": "1120000"
+    },
+    "sec": 20.62112069129944,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": false,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": true,
+      "date_ok": true,
+      "seller_cer": 0.0,
+      "addr_cer": 0.8490566037735849
+    }
+  },
+  "hoadon10.jpg": {
+    "pred": {
+      "SELLER": "Tachan Coffee 8 Tea",
+      "ADDRESS": "Không tìm thấy",
+      "TIMESTAMP": "81.000 d",
+      "TOTAL_COST": "90,000",
+      "TOTAL_COST_RAW": "Tachan Coffee 8 Tea 90,000 81.000 d"
+    },
+    "gt": {
+      "SELLER": "Tachan Coffe & Tea",
+      "ADDRESS": "Quảng Bình",
+      "TIMESTAMP": "09/02/2025 10:06",
+      "TOTAL_COST": "81000"
+    },
+    "sec": 10.714876890182495,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": true,
+        "ADDRESS": false,
+        "TIMESTAMP": true,
+        "TOTAL_COST": true
+      },
+      "fallback_changed": {
+        "SELLER": true,
+        "ADDRESS": false,
+        "TIMESTAMP": true,
+        "TOTAL_COST": true
+      },
+      "any_triggered": true,
+      "any_changed": true
+    },
+    "scores": {
+      "total_ok": false,
+      "date_ok": false,
+      "seller_cer": 0.1111111111111111,
+      "addr_cer": 1.0
+    }
+  },
+  "hoadon11.jpg": {
+    "pred": {
+      "SELLER": "Tiệm Chè Mùa Hè",
+      "ADDRESS": "Không tìm thấy",
+      "TIMESTAMP": "28/06/2025",
+      "TOTAL_COST": "Không tìm thấy"
+    },
+    "gt": {
+      "SELLER": "Tiệm Chè Mùa Hè",
+      "ADDRESS": "688 Trường Sa, P.15, Q.Phú Nhuận, Lô B007, chung cư Ngô Tất Tố, P.19, Q.Bình Thạnh, TP.HCM",
+      "TIMESTAMP": "28/06/2025 17:45",
+      "TOTAL_COST": "210000"
+    },
+    "sec": 14.181953430175781,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": false,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": false,
+      "date_ok": true,
+      "seller_cer": 0.0,
+      "addr_cer": 1.0
+    }
+  },
+  "hoadon12.jpg": {
+    "pred": {
+      "SELLER": "Không tìm thấy",
+      "ADDRESS": "Không tìm thấy",
+      "TIMESTAMP": "01/12/2025",
+      "TOTAL_COST": "Tổng thanh toán"
+    },
+    "gt": {
+      "SELLER": "Busan Chicken",
+      "ADDRESS": "60 Tố Hữu, Phường Cam Ranh",
+      "TIMESTAMP": "01/12/2025 16:44",
+      "TOTAL_COST": "204000"
+    },
+    "sec": 12.923245429992676,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": true
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": true,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": false,
+      "date_ok": true,
+      "seller_cer": 1.0,
+      "addr_cer": 1.0
+    }
+  },
+  "hoadon13.jpg": {
+    "pred": {
+      "SELLER": "6 TẠI KHOẢN BIDY 8843543886",
+      "ADDRESS": "Không tìm thấy",
+      "TIMESTAMP": "Không tìm thấy",
+      "TOTAL_COST": "53,000",
+      "TOTAL_COST_RAW": "53,000"
+    },
+    "gt": {
+      "SELLER": "TAPHOAHAANH",
+      "ADDRESS": "",
+      "TIMESTAMP": "19:43:58 13-5-2026",
+      "TOTAL_COST": "53000"
+    },
+    "sec": 12.548973321914673,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": false,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": true,
+      "date_ok": false,
+      "seller_cer": 1.0,
+      "addr_cer": null
+    }
+  },
+  "hoadon14.jpg": {
+    "pred": {
+      "SELLER": "Không tìm thấy",
+      "ADDRESS": "Không tìm thấy",
+      "TIMESTAMP": "Không tìm thấy",
+      "TOTAL_COST": "105,000",
+      "TOTAL_COST_RAW": "105,000"
+    },
+    "gt": {
+      "SELLER": "GS25",
+      "ADDRESS": "",
+      "TIMESTAMP": "13/10/2026 16:10:23",
+      "TOTAL_COST": "105000"
+    },
+    "sec": 9.877298831939697,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": false,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": true,
+      "date_ok": false,
+      "seller_cer": 1.0,
+      "addr_cer": null
+    }
+  },
+  "hoadon15.jpg": {
+    "pred": {
+      "SELLER": "Không tìm thấy",
+      "ADDRESS": "Không tìm thấy",
+      "TIMESTAMP": "Không tìm thấy",
+      "TOTAL_COST": "Không tìm thấy"
+    },
+    "gt": {
+      "SELLER": "BÁCH HÓA XANH",
+      "ADDRESS": "",
+      "TIMESTAMP": "13/10/2026 12:34",
+      "TOTAL_COST": "73600"
+    },
+    "sec": 0.7139322757720947,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": false,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": false,
+      "date_ok": false,
+      "seller_cer": 1.0,
+      "addr_cer": null
+    }
+  },
+  "hoadon16.jpg": {
+    "pred": {
+      "SELLER": "Không tìm thấy",
+      "ADDRESS": "Không tìm thấy",
+      "TIMESTAMP": "Không tìm thấy",
+      "TOTAL_COST": "60,000",
+      "TOTAL_COST_RAW": "60,000"
+    },
+    "gt": {
+      "SELLER": "WinMart",
+      "ADDRESS": "",
+      "TIMESTAMP": "13/10/2026 16:04",
+      "TOTAL_COST": "60000"
+    },
+    "sec": 8.789359092712402,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": false,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": true,
+      "date_ok": false,
+      "seller_cer": 1.0,
+      "addr_cer": null
+    }
+  },
+  "hoadon2.jpg": {
+    "pred": {
+      "SELLER": "Winmart",
+      "ADDRESS": "2004202 HIẾU TÍNH THỊ NHẤN",
+      "TIMESTAMP": "Không tìm thấy",
+      "TOTAL_COST": "Không tìm thấy"
+    },
+    "gt": {
+      "SELLER": "WinMart",
+      "ADDRESS": "",
+      "TIMESTAMP": "23/04/2026 07:37",
+      "TOTAL_COST": "187769"
+    },
+    "sec": 11.167284727096558,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": false,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": false,
+      "date_ok": false,
+      "seller_cer": 0.0,
+      "addr_cer": null
+    }
+  },
+  "hoadon3.jpg": {
+    "pred": {
+      "SELLER": "Không tìm thấy",
+      "ADDRESS": "Không tìm thấy",
+      "TIMESTAMP": "Không tìm thấy",
+      "TOTAL_COST": "Tổng cộng"
+    },
+    "gt": {
+      "SELLER": "",
+      "ADDRESS": "",
+      "TIMESTAMP": "",
+      "TOTAL_COST": "11225000"
+    },
+    "sec": 8.231346607208252,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": true
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": true,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": false,
+      "date_ok": null,
+      "seller_cer": null,
+      "addr_cer": null
+    }
+  },
+  "hoadon4.jpg": {
+    "pred": {
+      "SELLER": "SÍT ĐÁT - PHAN VĂN TRỊ",
+      "ADDRESS": "Địa chỉ 781 TĐạt . 1 Phương 7, Gó Vớp, Hồ",
+      "TIMESTAMP": "Không tìm thấy",
+      "TOTAL_COST": "Không tìm thấy"
+    },
+    "gt": {
+      "SELLER": "Sít Đát - Phan Văn Trị",
+      "ADDRESS": "707 Phan Văn Trị, Phường 7, Gò Vấp, Hồ Chí Minh, Việt Nam",
+      "TIMESTAMP": "19/05/2026 23:32",
+      "TOTAL_COST": "2861040"
+    },
+    "sec": 14.166322946548462,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": false,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": false,
+      "date_ok": false,
+      "seller_cer": 0.0,
+      "addr_cer": 0.6666666666666666
+    }
+  },
+  "hoadon5.jpg": {
+    "pred": {
+      "SELLER": "Không tìm thấy",
+      "ADDRESS": "Không tìm thấy",
+      "TIMESTAMP": "28/06/2025",
+      "TOTAL_COST": "155,241",
+      "TOTAL_COST_RAW": "155,241.6"
+    },
+    "gt": {
+      "SELLER": "",
+      "ADDRESS": "",
+      "TIMESTAMP": "28/06/2025 20:34",
+      "TOTAL_COST": "2095762"
+    },
+    "sec": 10.379276990890503,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": false,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": false,
+      "date_ok": true,
+      "seller_cer": null,
+      "addr_cer": null
+    }
+  },
+  "hoadon6.jpg": {
+    "pred": {
+      "SELLER": "Không tìm thấy",
+      "ADDRESS": "Không tìm thấy",
+      "TIMESTAMP": "28.10.2023",
+      "TOTAL_COST": "1213000",
+      "TOTAL_COST_RAW": "1213000"
+    },
+    "gt": {
+      "SELLER": "ROLL",
+      "ADDRESS": "28 Thảo Điền Q2",
+      "TIMESTAMP": "28/10/2023 21:07",
+      "TOTAL_COST": "1213000"
+    },
+    "sec": 11.511591672897339,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": false,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": true,
+      "date_ok": true,
+      "seller_cer": 1.0,
+      "addr_cer": 1.0
+    }
+  },
+  "hoadon7.jpg": {
+    "pred": {
+      "SELLER": "Không tìm thấy",
+      "ADDRESS": "Không tìm thấy",
+      "TIMESTAMP": "Không tìm thấy",
+      "TOTAL_COST": "2.069.614",
+      "TOTAL_COST_RAW": "2.069.6144"
+    },
+    "gt": {
+      "SELLER": "",
+      "ADDRESS": "",
+      "TIMESTAMP": "",
+      "TOTAL_COST": "2069614"
+    },
+    "sec": 8.17269253730774,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": false,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": true,
+      "date_ok": null,
+      "seller_cer": null,
+      "addr_cer": null
+    }
+  },
+  "hoadon8.jpg": {
+    "pred": {
+      "SELLER": "OVERNIGHTBEER DELIOVERNIGHTBEER",
+      "ADDRESS": "DELIOVERNIGHTBEER",
+      "TIMESTAMP": "010 va 22/101/2059,037",
+      "TOTAL_COST": "Không tìm thấy"
+    },
+    "gt": {
+      "SELLER": "OVER NIGHT BEER",
+      "ADDRESS": "Nguyễn Tất Thành, Tam Kỳ, Quảng Nam",
+      "TIMESTAMP": "24/01/2026 23:11",
+      "TOTAL_COST": "1485000"
+    },
+    "sec": 11.846498489379883,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": true,
+        "TIMESTAMP": true,
+        "TOTAL_COST": false
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": true,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": true,
+      "any_changed": true
+    },
+    "scores": {
+      "total_ok": false,
+      "date_ok": false,
+      "seller_cer": 1.0,
+      "addr_cer": 0.9428571428571428
+    }
+  },
+  "hoadon9.jpg": {
+    "pred": {
+      "SELLER": "HÓA ĐƠN THANH TOÁN",
+      "ADDRESS": "By Binh Minh Oi 11 Thanh toàn tiên mặt Trên anh toàn tiên mạt",
+      "TIMESTAMP": "24/02/2025",
+      "TOTAL_COST": "1,490,000 120,000"
+    },
+    "gt": {
+      "SELLER": "Bình Minh Oi",
+      "ADDRESS": "",
+      "TIMESTAMP": "24/02/2025 11:47",
+      "TOTAL_COST": "1490000"
+    },
+    "sec": 17.44676923751831,
+    "meta": {
+      "fallback_triggered": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": true
+      },
+      "fallback_changed": {
+        "SELLER": false,
+        "ADDRESS": false,
+        "TIMESTAMP": false,
+        "TOTAL_COST": false
+      },
+      "any_triggered": true,
+      "any_changed": false
+    },
+    "scores": {
+      "total_ok": false,
+      "date_ok": true,
+      "seller_cer": 1.0,
+      "addr_cer": null
+    }
+  }
+}

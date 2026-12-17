@@ -1,0 +1,58 @@
+{
+  "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "device": "cuda:0",
+  "results": {
+    "a_p1_prime_conf0.35": {
+      "conf": 0.35,
+      "config": "a_p1_prime",
+      "n_images": 173,
+      "total_acc_pct": 77.78,
+      "total_n": 162,
+      "timestamp_acc_pct": 84.34,
+      "timestamp_n": 166,
+      "seller_cer": 0.1732,
+      "seller_n": 164,
+      "address_cer": 0.2158,
+      "address_n": 159
+    },
+    "d_p3_full_conf0.35": {
+      "conf": 0.35,
+      "config": "d_p3_full",
+      "n_images": 173,
+      "total_acc_pct": 79.01,
+      "total_n": 162,
+      "timestamp_acc_pct": 83.73,
+      "timestamp_n": 166,
+      "seller_cer": 0.1691,
+      "seller_n": 164,
+      "address_cer": 0.2269,
+      "address_n": 159
+    },
+    "a_p1_prime_conf0.5": {
+      "conf": 0.5,
+      "config": "a_p1_prime",
+      "n_images": 173,
+      "total_acc_pct": 77.78,
+      "total_n": 162,
+      "timestamp_acc_pct": 83.13,
+      "timestamp_n": 166,
+      "seller_cer": 0.1732,
+      "seller_n": 164,
+      "address_cer": 0.2236,
+      "address_n": 159
+    },
+    "d_p3_full_conf0.5": {
+      "conf": 0.5,
+      "config": "d_p3_full",
+      "n_images": 173,
+      "total_acc_pct": 80.25,
+      "total_n": 162,
+      "timestamp_acc_pct": 82.53,
+      "timestamp_n": 166,
+      "seller_cer": 0.1708,
+      "seller_n": 164,
+      "address_cer": 0.2308,
+      "address_n": 159
+    }
+  }
+}

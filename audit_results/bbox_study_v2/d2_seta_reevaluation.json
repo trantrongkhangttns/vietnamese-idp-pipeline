@@ -1,0 +1,105 @@
+{
+  "full_set_a_170": {
+    "images_count": 170,
+    "gt_total": 955,
+    "hits_total": 859,
+    "recall_overall": 89.95,
+    "by_class": {
+      "SELLER": {
+        "total": 169,
+        "hits": 161,
+        "recall": 95.27
+      },
+      "ADDRESS": {
+        "total": 285,
+        "hits": 270,
+        "recall": 94.74
+      },
+      "TIMESTAMP": {
+        "total": 196,
+        "hits": 164,
+        "recall": 83.67
+      },
+      "TOTAL_COST": {
+        "total": 305,
+        "hits": 264,
+        "recall": 86.56
+      }
+    }
+  },
+  "leaked_subset": {
+    "images_count": 6,
+    "gt_total": 38,
+    "hits_total": 38,
+    "recall_overall": 100.0,
+    "by_class": {
+      "SELLER": {
+        "total": 6,
+        "hits": 6,
+        "recall": 100.0
+      },
+      "ADDRESS": {
+        "total": 14,
+        "hits": 14,
+        "recall": 100.0
+      },
+      "TIMESTAMP": {
+        "total": 6,
+        "hits": 6,
+        "recall": 100.0
+      },
+      "TOTAL_COST": {
+        "total": 12,
+        "hits": 12,
+        "recall": 100.0
+      }
+    }
+  },
+  "clean_set_a_filtered": {
+    "images_count": 164,
+    "gt_total": 917,
+    "hits_total": 821,
+    "recall_overall": 89.53,
+    "by_class": {
+      "SELLER": {
+        "total": 163,
+        "hits": 155,
+        "recall": 95.09
+      },
+      "ADDRESS": {
+        "total": 271,
+        "hits": 256,
+        "recall": 94.46
+      },
+      "TIMESTAMP": {
+        "total": 190,
+        "hits": 158,
+        "recall": 83.16
+      },
+      "TOTAL_COST": {
+        "total": 293,
+        "hits": 252,
+        "recall": 86.01
+      }
+    }
+  },
+  "optimism_margin": {
+    "overall_recall_diff": 0.42,
+    "SELLER_diff": 0.18,
+    "ADDRESS_diff": 0.28,
+    "TIMESTAMP_diff": 0.51,
+    "TOTAL_COST_diff": 0.55
+  },
+  "validation_split_analysis": {
+    "val_dir": "dataset/images/val",
+    "total_images_in_val": 173,
+    "set_a_mcocr_images_in_val": 170,
+    "set_a_percentage_of_val": 98.27,
+    "non_set_a_images_in_val": [
+      "hoadon13.jpg",
+      "hoadon15.jpg",
+      "hoadon6.webp"
+    ],
+    "checkpoint_selection": "Ultralytics YOLO uses val loss/mAP to select best.pt. Since Set A represents 98.3% of val, best.pt was explicitly chosen on Set A."
+  }
+}

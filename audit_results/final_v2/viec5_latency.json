@@ -1,0 +1,68 @@
+{
+  "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "device": "cuda:0",
+  "results": {
+    "a_p1_prime": {
+      "label": "(a) P1'",
+      "n": 50,
+      "stages": {
+        "yolo_ms": {
+          "mean_ms": 16.57,
+          "median_ms": 12.81,
+          "p95_ms": 35.2
+        },
+        "vietocr_ms": {
+          "mean_ms": 600.72,
+          "median_ms": 581.62,
+          "p95_ms": 983.33
+        },
+        "layoutlmv3_ms": {
+          "mean_ms": 0.0,
+          "median_ms": 0.0,
+          "p95_ms": 0.0
+        },
+        "post_ms": {
+          "mean_ms": 0.05,
+          "median_ms": 0.05,
+          "p95_ms": 0.05
+        },
+        "e2e_ms": {
+          "mean_ms": 617.34,
+          "median_ms": 595.81,
+          "p95_ms": 1000.61
+        }
+      }
+    },
+    "d_p3_full": {
+      "label": "(d) P3 đầy đủ",
+      "n": 50,
+      "stages": {
+        "yolo_ms": {
+          "mean_ms": 21.55,
+          "median_ms": 21.7,
+          "p95_ms": 34.07
+        },
+        "vietocr_ms": {
+          "mean_ms": 980.4,
+          "median_ms": 992.2,
+          "p95_ms": 1676.34
+        },
+        "layoutlmv3_ms": {
+          "mean_ms": 90.8,
+          "median_ms": 91.28,
+          "p95_ms": 125.47
+        },
+        "post_ms": {
+          "mean_ms": 0.07,
+          "median_ms": 0.06,
+          "p95_ms": 0.12
+        },
+        "e2e_ms": {
+          "mean_ms": 1092.82,
+          "median_ms": 1100.17,
+          "p95_ms": 1805.16
+        }
+      }
+    }
+  }
+}

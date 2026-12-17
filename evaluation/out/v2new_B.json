@@ -1,0 +1,146 @@
+{
+ "hoadon1.jpg": {
+  "pred": {
+   "SELLER": "Số 14 Nguyễn Bình",
+   "ADDRESS": "PHỐ CÁ PHAN Số 14 Nguyễn Bình Phường Hai Bà Khiêm",
+   "TIMESTAMP": "18/09/2025",
+   "TOTAL_COST": "2 150,000"
+  },
+  "sec": 0
+ },
+ "hoadon2.jpg": {
+  "pred": {
+   "SELLER": "Scroer Scroll",
+   "ADDRESS": null,
+   "TIMESTAMP": "23/04/2026",
+   "TOTAL_COST": "187 769"
+  },
+  "sec": 0
+ },
+ "hoadon3.jpg": {
+  "pred": {
+   "SELLER": "KHOAI TẦY",
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": "11,225 000"
+  },
+  "sec": 0
+ },
+ "hoadon4.jpg": {
+  "pred": {
+   "SELLER": "LIS ĐÁT PHAN VĂN TRỊ 99 Vấp HỒ",
+   "ADDRESS": "i 707 Phan Văn Trị Phường Nam Chỉ Minh Việt",
+   "TIMESTAMP": "19/05/2026",
+   "TOTAL_COST": "168,000"
+  },
+  "sec": 0
+ },
+ "hoadon5.jpg": {
+  "pred": {
+   "SELLER": "PHIEU TAM VINH",
+   "ADDRESS": "Phọc ĐỊA CHỈ: TRẦN TRẦN THỊ NHợt LAN",
+   "TIMESTAMP": "28/06/2025 20:34",
+   "TOTAL_COST": "2,095,762"
+  },
+  "sec": 0
+ },
+ "hoadon6.jpg": {
+  "pred": {
+   "SELLER": "HOA Đơn TẠM TINH",
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": "213 000"
+  },
+  "sec": 0
+ },
+ "hoadon7.jpg": {
+  "pred": {
+   "SELLER": "1044 Lộc",
+   "ADDRESS": null,
+   "TIMESTAMP": null,
+   "TOTAL_COST": "2.069.069"
+  },
+  "sec": 0
+ },
+ "hoadon8.jpg": {
+  "pred": {
+   "SELLER": "HOA Đơn TẠM",
+   "ADDRESS": "Nguyễn TOVER NIGHT Tiền 8ĐT: Thành, Tan: BEER",
+   "TIMESTAMP": "24/01/2026",
+   "TOTAL_COST": "485 000"
+  },
+  "sec": 0
+ },
+ "hoadon9.jpg": {
+  "pred": {
+   "SELLER": "SHIEE",
+   "ADDRESS": "89 1.490,000 SHIEE PASC VIER",
+   "TIMESTAMP": null,
+   "TOTAL_COST": "120,000"
+  },
+  "sec": 0
+ },
+ "hoadon10.jpg": {
+  "pred": {
+   "SELLER": "TAM TỔNH",
+   "ADDRESS": null,
+   "TIMESTAMP": "09/02/2020 10:04",
+   "TOTAL_COST": null
+  },
+  "sec": 0
+ },
+ "hoadon11.jpg": {
+  "pred": {
+   "SELLER": "Tiệm Chờ Mừa PHA",
+   "ADDRESS": "CS1: 889 Truong Sa, GLA Phú Nhuận CS2: 07 8007 chung Cự Ngô Tất Tổ P.19 Q.Bình Thạnh TP HCM",
+   "TIMESTAMP": "28/06/2025",
+   "TOTAL_COST": "210 000"
+  },
+  "sec": 0
+ },
+ "hoadon12.jpg": {
+  "pred": {
+   "SELLER": "BUSAN Busan Chicken",
+   "ADDRESS": null,
+   "TIMESTAMP": "01/12/2025 16:17",
+   "TOTAL_COST": "204.000"
+  },
+  "sec": 0
+ },
+ "hoadon13.jpg": {
+  "pred": {
+   "SELLER": "TAPHCAHAANH",
+   "ADDRESS": "TP. Cẩm Phả, Quảng Ninh",
+   "TIMESTAMP": "13-05-2026 19:43:58",
+   "TOTAL_COST": "53 000"
+  },
+  "sec": 0
+ },
+ "hoadon14.jpg": {
+  "pred": {
+   "SELLER": "Xuất HD",
+   "ADDRESS": null,
+   "TIMESTAMP": "13/10/2026 16:16:16",
+   "TOTAL_COST": "105 000"
+  },
+  "sec": 0
+ },
+ "hoadon15.jpg": {
+  "pred": {
+   "SELLER": "VINIM",
+   "ADDRESS": "Giay Khách in bio 940 GHỜ VAI TẠI 640t buchhoaxanh 000 ĐC: tra GIỜ: C94D:11B18 HB VAI chỉ XUẦE trong NGÀY: Giờp 18001067 baiến PHẢ CA3 quỹ khách da đồng chinh BÁCH da 1180 04 CHẦN t41: Số 10,000 band toan: 30:08 ĐỊA CHỈ:",
+   "TIMESTAMP": "23/10/2026 12:34",
+   "TOTAL_COST": "73 600"
+  },
+  "sec": 0
+ },
+ "hoadon16.jpg": {
+  "pred": {
+   "SELLER": "VinMart",
+   "ADDRESS": "PHIEU TỈNH TIỀN",
+   "TIMESTAMP": "13/10/2026",
+   "TOTAL_COST": "09 000"
+  },
+  "sec": 0
+ }
+}
