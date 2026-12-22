@@ -3,8 +3,7 @@
 Hệ thống trích xuất 4 trường thông tin trên hóa đơn tiếng Việt (`SELLER`, `ADDRESS`, `TIMESTAMP`, `TOTAL_COST`) sử dụng **YOLO26n**, **Base VietOCR** và tùy chọn **LayoutLMv3** + hậu xử lý. Repo này tập trung vào **đánh giá trung thực trên tập test held-out**, **kiểm tra rò rỉ dữ liệu (leakage audit)** và **đo mức suy giảm khi gặp domain shift**.
 
 
-![Demo](demo_examples/demo.gif)
-*(Thay bằng file GIF/video 15–20s quay `demo_app.py`)*
+<img width="800" height="500" alt="ScreenRecording2026-12-22183402-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/0b8dd223-93c5-4269-9d26-7bbe1f9d1b9a" />
 
 ## Tóm tắt kết quả chính (TL;DR)
 - **Độ chính xác tương đương giữa các dòng YOLO:** Trên tập `test` in-domain (`n=175`), YOLOv8n / v10n / v11n / v26n nằm trong cùng biên độ nhiễu seed (~`0.895` mAP@50, `0.610` mAP@50-95). Chọn **YOLO26n** vì nhẹ nhất (`2.51M` params, `5.36 MB`).
