@@ -65,4 +65,18 @@ test.jpg
 # Giữ lại ảnh nhỏ phục vụ Demo & Báo cáo
 !demo_examples/
 !demo_examples/*.jpg
+demo_examples/hoadon10.jpg
 !audit_results/**/figures/*.png
+
+# Database & dữ liệu cá nhân / đánh giá nội bộ
+*.db
+*.sqlite
+*.sqlite3
+ground_truth.json
+audit_results/user_prompt_full.txt
+evaluation/set_b/
+evaluation/set_b.csv
+evaluation/set_b_bbox_labels/
+evaluation/set_b_bbox_labels_backup/
+evaluation/out/
+evaluation/raw/
