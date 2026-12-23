@@ -2,7 +2,7 @@
 
 [English](README.md) | Tiếng Việt
 
-Vietnamese Invoice Information Extraction (IDP) is an end-to-end document AI system that extracts four key fields (`SELLER`, `ADDRESS`, `TIMESTAMP`, `TOTAL_COST`) from Vietnamese receipt images. The default production pipeline (**P1'**) combines **YOLO26n** region detection, **Base VietOCR** (`vgg_transformer`) text recognition, and deterministic regex/rule post-processing, achieving **617.34 ms/image** mean latency on an RTX 4050 Laptop GPU (`1.77x` faster than the LayoutLMv3-augmented **P3** branch). On the held-out in-domain MC-OCR test set (`n=174`), P1' reaches **73.0%** `TOTAL_COST` and **77.0%** `TIMESTAMP` accuracy, while out-of-domain evaluation on real-world receipts (**Set B**, `n=16`) reveals a substantial domain shift (**37.5%** `TOTAL_COST`, **42.9%** `TIMESTAMP`) driven primarily by detector missed regions.
+Hệ thống trích xuất thông tin hóa đơn tiếng Việt (IDP) gồm 4 trường (`SELLER`, `ADDRESS`, `TIMESTAMP`, `TOTAL_COST`). Pipeline mặc định (**P1'**) kết hợp **YOLO26n**, **Base VietOCR** (`vgg_transformer`) và hậu xử lý bằng luật/regex, đạt độ trễ trung bình **617.34 ms/ảnh** trên GPU RTX 4050 Laptop (nhanh hơn **1.77×** so với nhánh **P3** có thêm LayoutLMv3). Trên tập kiểm thử cùng phân phối MC-OCR (`n=174`), **P1'** đạt **73.0%** `TOTAL_COST` và **77.0%** `TIMESTAMP`; khi đánh giá ngoài miền trên hóa đơn thực tế (**Set B**, `n=16`), độ chính xác giảm mạnh do lệch phân phối và detector bỏ sót vùng (**37.5%** `TOTAL_COST`, **42.9%** `TIMESTAMP`).
 
 ---
 
