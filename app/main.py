@@ -10,6 +10,7 @@ from app.policy import check_policy
 from app.utils import save_image, parse_amount
 import cv2
 import numpy as np
+import os
 from fastapi.staticfiles import StaticFiles 
 from fastapi.middleware.cors import CORSMiddleware
 # Thêm vào đầu main.py hoặc 1 file schemas.py riêng
@@ -32,6 +33,7 @@ class ReceiptUpdate(BaseModel):
     total_cost: Optional[float] = None
 app = FastAPI(title="Hệ thống duyệt chi phí công tác nội bộ")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+os.makedirs("uploads", exist_ok=True)
 app.mount("/uploads", StaticFiles(directory="uploads"), name="uploads")
 @app.on_event("startup")
 def startup():
