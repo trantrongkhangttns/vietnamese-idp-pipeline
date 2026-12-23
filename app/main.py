@@ -5,11 +5,12 @@ import json
 from datetime import datetime
 from app.database import get_db, init_db
 from app.models import Trip, Receipt, ApprovalLog, ReceiptStatus, TripStatus, User
-from app.pipeline import process_receipt_array, load_models
+from app.pipeline_v4 import process_receipt_array, load_models, get_active_mode
 from app.policy import check_policy
 from app.utils import save_image, parse_amount
 import cv2
 import numpy as np
+import os
 from fastapi.staticfiles import StaticFiles 
 from fastapi.middleware.cors import CORSMiddleware
 # Thêm vào đầu main.py hoặc 1 file schemas.py riêng
@@ -32,11 +33,17 @@ class ReceiptUpdate(BaseModel):
     total_cost: Optional[float] = None
 app = FastAPI(title="Hệ thống duyệt chi phí công tác nội bộ")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+os.makedirs("uploads", exist_ok=True)
 app.mount("/uploads", StaticFiles(directory="uploads"), name="uploads")
 @app.on_event("startup")
 def startup():
     init_db()
-    load_models()  # nạp DBNet++/VietOCR/SDMGR 1 lần, như đã làm ở FastAPI V1
+    load_models()  # nạp YOLO26n + Base VietOCR 1 lần (mặc định P1')
+
+
+@app.get("/health")
+def health():
+    return {"status": "ok", "mode": get_active_mode()}
 
 
 # --- Nhân viên: tạo chuyến công tác ---
